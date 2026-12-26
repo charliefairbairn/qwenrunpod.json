@@ -1,0 +1,65 @@
+---
+name: tesco-retail-research
+description: Build or refresh the "Tesco's Research" Zegazone collection: a sourced competitor watch on Tesco and the UK grocery market (Sainsbury's, Asda, Aldi, Lidl, Morrisons, M&S, Ocado, Waitrose, Co-op, Iceland), plus mergers and acquisitions and changes in laws and regulation. Use when asked to run the Tesco research weekly, monthly or ad hoc, or to repeat it for another retailer or period.
+---
+
+# Tesco retail research
+
+## 1. Choose the run
+- **weekly**: window = last 7 days. **monthly**: last 30 days. **ad hoc**: the dates or topic the user gives (default 30 days).
+- State the window as exact dates in every document.
+- First run: create the layout in section 2. Later runs: reuse it, add only new sources, and add a dated update (section 7).
+
+## 2. Layout (keep exactly)
+Top collection **Tesco's Research** (private) holding:
+- Note **Summary: Tesco and competitors, <start> to <end>**.
+- Sub-collections, one per retailer group, holding only sources: **Tesco**, **Sainsbury's**, **Asda**, **Aldi**, **Lidl**, **Morrisons**, **M&S and Ocado**, **Waitrose, Co-op and Iceland**, **Market-wide**.
+- **Mergers and Acquisitions**: note "Summary: Mergers and acquisitions" plus sources.
+- **Laws and Regulation**: note "Summary: Laws and regulation" plus sources.
+- **Skills**: this skill and a note explaining it.
+
+Find existing collections with `collections_tree` before creating anything. Never create a duplicate.
+
+## 3. Gather: seven parallel sweeps
+Run each as its own sub-agent (or in turn). Each does 30 to 60 web searches and returns a JSON array of `{url, title, outlet, date, retailer or topic, background, summary}`. Rules for every sweep: only items actually seen in a search result, real URL, one or two factual sentences with figures, date as YYYY-MM-DD (or YYYY-MM and say the day is unknown). Never invent.
+
+1. **Tesco**: results, share, pricing and Clubcard, stores, technology, crime, legal, recalls, Ireland and central Europe, broker notes, buyback.
+2. **Sainsbury's and Asda**.
+3. **Aldi and Lidl**.
+4. **Morrisons, M&S, Ocado, Waitrose, Co-op, Iceland**.
+5. **Market-wide**: Worldpanel and NIQ share and inflation, BRC monitors, ONS retail sales and CPI, Which? price tables, price wars, footfall, shoplifting, IGD, year-ahead predictions, trading-update dates.
+6. **Mergers and acquisitions**: mergers, disposals, takeover talk, stake changes, joint ventures, private-equity owners, CMA merger reviews, for all the retailers above plus Amazon, Booker, Nisa, Costcutter, Spar, Bestway and key suppliers. Include still-live earlier deals as `background: true`. Report each claim as Confirmed, Reported or Opinion.
+7. **Laws and regulation**: Budget and business rates, wages and employment rights, deposit return and packaging fees, HFSS rules, CMA (fuel, loyalty and unit pricing, consumer powers), Groceries Code, retail crime, tobacco, vapes and alcohol, food law and UK–EU trade, courts and planning cases, data and cyber, Scotland, Wales, NI and Ireland. Label each In force, Legislated (with date), Proposed or Court. Include legislated changes not yet in effect as `background: true`.
+
+Sources that work: thegrocer.co.uk, grocerygazette.co.uk, retailgazette.co.uk, retail-week.com, kamcity.com, retailtimes.co.uk, cityam.com, proactiveinvestors.com, sharecast.com, talkingretail.com, conveniencestore.co.uk, igd.com, which.co.uk, brc.org.uk, worldpanelbynumerator.com, nielseniq.com, gov.uk, company press centres, fwi.co.uk, farminguk.com, fruitnet.com, law-firm briefings. Site-restricted searches of BBC, Guardian, Reuters, FT, Telegraph, Independent and Sky are often refused: use syndicated copies and say so.
+
+## 4. X (Twitter): the workaround
+No login or API key. Keyword search of X is not possible this way, so find posts first, then read them.
+1. **Find posts**: web search restricted to the domain `x.com` (for example "Tesco Clubcard", "Aldi new store", each retailer name with a topic). Collect `https://x.com/<handle>/status/<id>` URLs.
+2. **Read a post**: GET `https://publish.x.com/oembed?omit_script=1&url=<post url>`. The `html` field holds the text and `author_name` the author. Long posts are cut with "…". (`publish.twitter.com` redirects to this host.)
+3. **Date a post** from its id: milliseconds since 1970 = `(id >> 22) + 1288834974657`. Drop posts outside the window.
+4. **Account feeds**, where `x.com` is reachable: fetch `https://x.com/<handle>` with a browser User-Agent to get the latest five post ids, then `https://cdn.syndication.twimg.com/tweet-result?id=<id>&token=x`; fall back to step 2. Cloud sessions usually cannot reach `x.com` and get 403 from the syndication host, so rely on steps 1 to 3 there.
+5. Network allowlist needed: `publish.x.com`, `publish.twitter.com`.
+6. Tag claims from unknown accounts `unverified`. Say in the summary that X was sampled, not searched in full.
+
+## 5. YouTube
+Web search for videos on each retailer in the window; keep title, channel and date. Treat commentary channels as sentiment, not fact.
+
+## 6. File the sources
+- De-duplicate by URL (ignore `www.` and trailing `/`) against items already in the collection and across sweeps. Prefer the retailer sub-collection over Market-wide.
+- One item per source: `items_add`, kind `link`, into the matching sub-collection, with `name` = headline, `description` = "<outlet>, <date>. <summary>", `tags` = retailer or topic, plus `x`, `youtube`, `background` or `unverified` where they apply. X links get a snapshot automatically.
+- Split filing across parallel workers, about 20 calls per message. Report counts and failures.
+
+## 7. Write the summaries
+Three Markdown documents, each saved as a file and as a note:
+- **Main summary**: market scoreboard (share, sales growth, inflation), Tesco, each competitor, themes, YouTube, what is coming, gaps and caveats, X section, new findings.
+- **Mergers and acquisitions**: short version, then per retailer, what it means for Tesco, not found.
+- **Laws and regulation**: table of dates to watch, then per topic, who is most affected, not found.
+
+Rules: plain short sentences; every figure traceable to a filed source; mark anything you calculated yourself; flag conflicts between sources instead of choosing silently; end with what was not found or not verified. On a repeat run, add a dated section "Update <start> to <end>" at the end of each note (edit, do not resend the note) and update the scoreboard.
+
+## 8. Images
+Every collection cover and note thumbnail must be **square** (1200×1200 covers, 1024×1024 thumbnails). Render (HTML or SVG to PNG), check width equals height, then upload: `collections_set_cover` or `items_set_thumbnail` with `source: upload`, PUT the file to the returned URL, call again with `upload_id`. No retailer logos.
+
+## 9. Finish
+Tell the user: the window, items added per sub-collection, failures, the main findings in a few lines, and the limits (sources that could not be opened, X sampled only, undated items).
