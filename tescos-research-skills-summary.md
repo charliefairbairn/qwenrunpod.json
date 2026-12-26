@@ -9,6 +9,22 @@ One skill, `tesco-retail-research`, rebuilds or refreshes this whole collection.
 
 The first run builds the layout. Every later run first moves the current report, unchanged, into a dated folder inside **Archive**, then builds a fresh report in its place. Nothing is deleted.
 
+## What the agent needs
+Required:
+- **Zegazone connector**, signed in as the collection's owner.
+- **A web search tool** that can limit a search to one domain.
+- **Plain HTTPS requests** (for example curl), with network access to `publish.x.com`, `publish.twitter.com` and Zegazone's upload host.
+- **An image renderer** for square covers and thumbnails.
+
+Optional:
+- **Composio with a connected YouTube account**, for better YouTube search. Web search is the fallback.
+- **Sub-agents**, to run the searches in parallel.
+- **A page-fetch tool**, to read articles in full.
+- **Git access**, to commit the Markdown files.
+- **A scheduler**, for unattended weekly or monthly runs.
+
+Not needed: any X or Twitter account, API key or connector.
+
 ## What it produces
 - **Tesco's Research** with a main summary note.
 - Nine source sub-collections: Tesco, Sainsbury's, Asda, Aldi, Lidl, Morrisons, M&S and Ocado, Waitrose, Co-op and Iceland, and Market-wide.
