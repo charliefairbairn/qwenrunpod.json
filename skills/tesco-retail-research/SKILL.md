@@ -1,6 +1,6 @@
 ---
 name: tesco-retail-research
-description: Build or refresh the "Tesco's Research" Zegazone collection: a sourced competitor watch on Tesco and the UK grocery market (Sainsbury's, Asda, Aldi, Lidl, Morrisons, M&S, Ocado, Waitrose, Co-op, Iceland), plus mergers and acquisitions and changes in laws and regulation. Use when asked to run the Tesco research weekly, monthly or ad hoc, or to repeat it for another retailer or period. Requires the Zegazone connector, a web search tool and plain HTTPS requests; a Composio YouTube connection is optional. No X account or API key is needed.
+description: Build or refresh the "Tesco's Research" Zegazone collection: a sourced competitor watch on Tesco and the UK grocery market (Sainsbury's, Asda, Aldi, Lidl, Morrisons, M&S, Ocado, Waitrose, Co-op, Iceland), plus mergers and acquisitions and changes in laws and regulation. Use when asked to run the Tesco research weekly, monthly or ad hoc, or to repeat it for another retailer or period. Requires only the Zegazone connector, a web search tool and plain HTTPS requests. No other connector, account or API key is needed.
 ---
 
 # Tesco retail research
@@ -16,13 +16,12 @@ Check these before starting. Stop and tell the user if a required one is missing
 - **An image renderer** that outputs square PNGs, for example a headless browser (Playwright with Chromium) or Python with Pillow.
 
 **Optional**
-- **Composio connector with a connected YouTube account**: gives YouTube search by date and view count (`YOUTUBE_SEARCH_YOU_TUBE`). Without it, use web search for YouTube (section 5).
 - **Sub-agents**: the sweeps and the filing run in parallel with them. Without them, run each in turn; it takes longer.
 - **A page-fetch tool**: lets you read articles in full. Without it, summaries rest on search results; say so.
 - **Git repository access**: only if the Markdown files should also be committed.
 - **A scheduler** (scheduled task or cron): only for unattended weekly or monthly runs.
 
-**Not needed**: an X or Twitter account, API key or connector. No Reddit, Gmail, Drive or other connector is used.
+**Not needed**: any other connector. Zegazone is the only one. No Composio, no X or Twitter account or API key, no YouTube, Reddit, Gmail or Drive connection. Do not ask the user to connect anything else.
 
 ## 1. Choose the run
 - **weekly**: window = last 7 days. **monthly**: last 30 days. **ad hoc**: the dates or topic the user gives (default 30 days).
@@ -71,7 +70,7 @@ No login or API key. Keyword search of X is not possible this way, so find posts
 6. Tag claims from unknown accounts `unverified`. Say in the summary that X was sampled, not searched in full.
 
 ## 5. YouTube
-If Composio with YouTube is connected, search there by date and view count; otherwise web search for videos on each retailer in the window. Keep title, channel and date. Treat commentary channels as sentiment, not fact.
+Web search for videos on each retailer in the window; keep title, channel and date. Treat commentary channels as sentiment, not fact.
 
 ## 6. File the sources
 - De-duplicate by URL (ignore `www.` and trailing `/`) across sweeps. Do not de-duplicate against the Archive: each report stands alone. Prefer the retailer sub-collection over Market-wide.

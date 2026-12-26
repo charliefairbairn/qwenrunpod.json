@@ -17,13 +17,12 @@ Required:
 - **An image renderer** for square covers and thumbnails.
 
 Optional:
-- **Composio with a connected YouTube account**, for better YouTube search. Web search is the fallback.
 - **Sub-agents**, to run the searches in parallel.
 - **A page-fetch tool**, to read articles in full.
 - **Git access**, to commit the Markdown files.
 - **A scheduler**, for unattended weekly or monthly runs.
 
-Not needed: any X or Twitter account, API key or connector.
+Not needed: any other connector. Zegazone is the only one. No Composio, and no X, Twitter or YouTube account or API key.
 
 ## What it produces
 - **Tesco's Research** with a main summary note.
