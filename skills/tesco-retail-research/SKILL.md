@@ -8,7 +8,7 @@ description: Build or refresh the "Tesco's Research" Zegazone collection: a sour
 ## 1. Choose the run
 - **weekly**: window = last 7 days. **monthly**: last 30 days. **ad hoc**: the dates or topic the user gives (default 30 days).
 - State the window as exact dates in every document.
-- First run: create the layout in section 2. Later runs: reuse it, add only new sources, and add a dated update (section 7).
+- First run: create the layout in section 2. Every later run: archive the current report first (section 2a), then build a fresh one.
 
 ## 2. Layout (keep exactly)
 Top collection **Tesco's Research** (private) holding:
@@ -18,7 +18,16 @@ Top collection **Tesco's Research** (private) holding:
 - **Laws and Regulation**: note "Summary: Laws and regulation" plus sources.
 - **Skills**: this skill and a note explaining it.
 
+- **Archive**: one dated sub-collection per earlier run.
+
 Find existing collections with `collections_tree` before creating anything. Never create a duplicate.
+
+## 2a. Archive the current report (every repeat run, before gathering)
+1. Create **Archive** inside Tesco's Research if it is missing.
+2. Inside Archive create a sub-collection named **<start> to <end> (archived <today>)**, using the window of the report being archived, read from its main summary title.
+3. Move into it, unchanged: the main summary note (`items_move`) and the eleven content sub-collections (`collections_move`): the nine retailer groups, Mergers and Acquisitions, and Laws and Regulation. Say each title back before moving. Never move **Skills** or **Archive**, and never delete anything.
+4. Recreate the eleven empty sub-collections with the same names. Copy each cover from its archived twin (`collections_set_cover`, `source: copy`, `from_collection`) and give the dated archive folder a square cover.
+5. Check the top level now holds only the new empty sub-collections, Skills and Archive, then continue. If any move fails, stop and report; do not gather into a half-archived layout.
 
 ## 3. Gather: seven parallel sweeps
 Run each as its own sub-agent (or in turn). Each does 30 to 60 web searches and returns a JSON array of `{url, title, outlet, date, retailer or topic, background, summary}`. Rules for every sweep: only items actually seen in a search result, real URL, one or two factual sentences with figures, date as YYYY-MM-DD (or YYYY-MM and say the day is unknown). Never invent.
@@ -46,7 +55,7 @@ No login or API key. Keyword search of X is not possible this way, so find posts
 Web search for videos on each retailer in the window; keep title, channel and date. Treat commentary channels as sentiment, not fact.
 
 ## 6. File the sources
-- De-duplicate by URL (ignore `www.` and trailing `/`) against items already in the collection and across sweeps. Prefer the retailer sub-collection over Market-wide.
+- De-duplicate by URL (ignore `www.` and trailing `/`) across sweeps. Do not de-duplicate against the Archive: each report stands alone. Prefer the retailer sub-collection over Market-wide.
 - One item per source: `items_add`, kind `link`, into the matching sub-collection, with `name` = headline, `description` = "<outlet>, <date>. <summary>", `tags` = retailer or topic, plus `x`, `youtube`, `background` or `unverified` where they apply. X links get a snapshot automatically.
 - Split filing across parallel workers, about 20 calls per message. Report counts and failures.
 
@@ -56,7 +65,7 @@ Three Markdown documents, each saved as a file and as a note:
 - **Mergers and acquisitions**: short version, then per retailer, what it means for Tesco, not found.
 - **Laws and regulation**: table of dates to watch, then per topic, who is most affected, not found.
 
-Rules: plain short sentences; every figure traceable to a filed source; mark anything you calculated yourself; flag conflicts between sources instead of choosing silently; end with what was not found or not verified. On a repeat run, add a dated section "Update <start> to <end>" at the end of each note (edit, do not resend the note) and update the scoreboard.
+Rules: plain short sentences; every figure traceable to a filed source; mark anything you calculated yourself; flag conflicts between sources instead of choosing silently; end with what was not found or not verified. On a repeat run the three notes are new; add a short "Changes since the last report" section to each by comparing with the archived note of the same name.
 
 ## 8. Images
 Every collection cover and note thumbnail must be **square** (1200×1200 covers, 1024×1024 thumbnails). Render (HTML or SVG to PNG), check width equals height, then upload: `collections_set_cover` or `items_set_thumbnail` with `source: upload`, PUT the file to the returned URL, call again with `upload_id`. No retailer logos.

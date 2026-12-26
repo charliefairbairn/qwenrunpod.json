@@ -7,7 +7,7 @@ One skill, `tesco-retail-research`, rebuilds or refreshes this whole collection.
 - **Monthly**: "Run the Tesco retail research skill for the last 30 days."
 - **Ad hoc**: give dates or a topic, for example "Run it for 1 to 15 January" or "Run only the mergers and acquisitions part".
 
-The first run builds the layout. Later runs reuse it, add only new sources, and add a dated update to each summary.
+The first run builds the layout. Every later run first moves the current report, unchanged, into a dated folder inside **Archive**, then builds a fresh report in its place. Nothing is deleted.
 
 ## What it produces
 - **Tesco's Research** with a main summary note.
