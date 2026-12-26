@@ -2,7 +2,7 @@
 
 **Period covered:** 26 November to 26 December 2026
 **Compiled:** 26 December 2026
-**Sources:** trade press, national news, company releases and YouTube. X/Twitter and Reddit could not be searched directly, so social sentiment comes from YouTube and press coverage only. Christmas trading results are not published yet (see section 6).
+**Sources:** trade press, national news, company releases and YouTube. Reddit could not be searched directly. X was sampled on 26 December 2026 (section 8); other social sentiment comes from YouTube and press coverage. Christmas trading results are not published yet (see section 6).
 
 ## 1. Market scoreboard
 
@@ -104,7 +104,47 @@ Based on video titles and descriptions; transcripts were not pulled.
 
 ## 7. Gaps and caveats
 
-- X/Twitter and Reddit were not searched directly (no access in this run).
+- Reddit was not searched directly (no access in this run). X was sampled only: posts found by web search, not full account feeds (section 8).
 - Several items come from headline listings rather than full articles: Tesco "Save to Clubcard", the Auror rollout, the Meta "Muse" launch, and Citi's forecast change.
 - Sources differ on whether Tesco's 28.0% share is marginally up or down year on year.
 - No Christmas 2026 trading numbers exist yet for any retailer.
+
+## 8. X (Twitter) posts, 26 Nov to 26 Dec 2026
+
+Added 26 December 2026. Posts were found by web search limited to x.com and each was read through X's public embed endpoint, so this is a sample, not a full sweep: the grocers' own account feeds could not be listed, and search returned mostly news outlets and a few individual shoppers. Engagement figures were not available. Times are UTC.
+
+### Tesco
+- **Whoosh data breach reaches the trade press (11 Dec).** [The Grocer](https://x.com/TheGrocer/status/2131389044047114419): "Tesco personal data hacked in #cyberattack involving customers of its Whoosh rapid delivery service". [Retail Week](https://x.com/RetailWeek/status/2131399757713060036) posted the same story 40 minutes later.
+- **Wider breach warning (16 Dec).** [The Gazette](https://x.com/TheGazette/status/2133129903570616493): "Shoppers warned of data breach after cyber attack hits THREE major retailers". The post does not name them.
+- **Unverified database-for-sale claim (22 Nov, just before the window).** [@DailyDarkWeb](https://x.com/DailyDarkWeb/status/2124437056600301975) said a forum seller was advertising "a Tesco customer database" of up to 23 million records. Not confirmed by Tesco or any outlet found here; whether it relates to the Whoosh incident is unknown.
+- **Clubcard two-tier pricing complaint (17 Dec).** Shopper [@JGWorldThoughts](https://x.com/JGWorldThoughts/status/2133619483533021510): "Would should I pay nearly double the price for items just because I don't have a stupid club card. Please explain how this is acceptable?"
+- **"Stealth price hikes" (6 Dec).** [Daily Mail](https://x.com/DailyMail/status/2129719319701356815): "Tesco shoppers claim supermarket giant is implementing eye-watering 'stealth price hikes' on onions".
+- **Clubcard giveaway (7 and 13 Dec).** Local papers ([Greenock Telegraph](https://x.com/greenocktele/status/2129817250597146914), [York Press](https://x.com/yorkpress/status/2132083647679213765)): "Tesco giving away £5.40 freebie to one million Clubcard members".
+
+### Morrisons and the 1p veg war
+- **Farmer backlash (18 Dec).** [@robjohnsonrj1](https://x.com/robjohnsonrj1/status/2133875454692188222), tagging @Morrisons: "This really is an insult to British farmers. 1p for selected vegetables. There is a massive amount of work and investment that goes into growing these."
+- **The counter-view (18 Dec).** [@_zmc_x](https://x.com/_zmc_x/status/2133933276217946191): "To not understand this is a loss leader is crazy... you get all your veg for probs less than £1 and then spend about £200 on drinks, snacks and everything else".
+
+### Aldi
+- **Store pipeline, via local papers.** First Leeds city centre store ([Yorkshire Evening Post](https://x.com/LeedsNews/status/2129891227612959073), 7 Dec); Penryn store, 40 jobs, £7m ([The Packet](https://x.com/ThePacket/status/2129892736421556429), 7 Dec); a £7m Derbyshire proposal ([Derbyshire Times](https://x.com/D_Times/status/2128828040486506962), 4 Dec); a Hereford update ([Hereford Times](https://x.com/herefordtimes/status/2130265944601530688), 8 Dec).
+- **Christmas dinner price (24 Nov, just before the window).** [The Grocer](https://x.com/TheGrocer/status/2125171570083504289): "Aldi has announced a Christmas dinner for eight for £10.85, or £1.36 a head. Undercutting Lidl by 26p". This differs from the £8.25 figure in section 3; the two may be different baskets and this has not been reconciled.
+- **Halal trial claim (18 Dec).** [@UKDispatch_](https://x.com/UKDispatch_/status/2133855199488065949) alleged Aldi trialled unlabelled halal food earlier in the year. Partisan account; not confirmed by any outlet found here.
+
+### Lidl
+- [The Irish News](https://x.com/irish_news/status/2127748705734533255) (1 Dec): "Lidl to open second supermarket in Enniskillen next week" (Northern Ireland, so Lidl Northern Ireland rather than Lidl GB).
+
+### M&S and Ocado
+- [Reuters UK](https://x.com/ReutersUK/status/2133164019192062414) (16 Dec): "M&S targets a bigger slice of Britain's weekly food shop".
+- [@marksandspencer](https://x.com/marksandspencer/status/2128439851498233991) (3 Dec), replying to a customer: "Our Christmas Food to Order was incredibly popular this year and a lot of the items have sold out."
+- [The Grocer](https://x.com/TheGrocer/status/2125185412201119926) (24 Nov, just before the window): "Sainsbury's, Ocado and M&S working with Meta's new personal AI agent Muse. Shoppers can 'plan, budget and build their online shop' at the supermarkets".
+
+### Asda
+- Viewer complaint about the Christmas advert's casting ([@NickWestbyNew](https://x.com/NickWestbyNew/status/2126721312039027073), 28 Nov). No posts from the window were found on the new chief executive or trading.
+
+### Sainsbury's
+- No posts from the window were found. Search returned only older posts on the Argos sale (July 2026) and Nectar Prices.
+
+### What the X sample adds
+- Clubcard pricing is the sharpest consumer complaint about Tesco on X, alongside the data breach.
+- The 1p veg promotions drew a farmer backlash and a "loss leader" defence in the same day.
+- Aldi's local store announcements get steady regional-press pickup.
