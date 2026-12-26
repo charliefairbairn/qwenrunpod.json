@@ -51,7 +51,7 @@ Worldpanel by Numerator, 12 weeks to 29 November 2026, published 8 December ([so
 
 ### Aldi
 - Says its prices are now more than 21% below the Big Four on average (18.5% a year ago), with £340m invested in price cuts in 2026. ([Retail Times](https://retailtimes.co.uk/aldi-ceo-giles-hurley-issues-christmas-message-to-shoppers/))
-- Christmas dinner for eight at £8.25, undercutting Tesco's £8.47; veg at 1p with no card.
+- Christmas dinner for eight cut in steps: £10.85 (24 Nov), £9.30 (4 Dec), £8.29 (9 Dec, 18p under Tesco's £8.47), £8.17 with 5p veg, then £8.05 with 1p veg (18 Dec), matched by Lidl. Source: The Grocer. An earlier draft said £8.25; no source supports that figure.
 - Nine store openings in December; long-term target of 1,500 UK stores.
 - Share is slipping slightly (10.4%) while Lidl grows much faster.
 
@@ -127,7 +127,7 @@ Added 26 December 2026. Posts were found by web search limited to x.com and each
 
 ### Aldi
 - **Store pipeline, via local papers.** First Leeds city centre store ([Yorkshire Evening Post](https://x.com/LeedsNews/status/2129891227612959073), 7 Dec); Penryn store, 40 jobs, £7m ([The Packet](https://x.com/ThePacket/status/2129892736421556429), 7 Dec); a £7m Derbyshire proposal ([Derbyshire Times](https://x.com/D_Times/status/2128828040486506962), 4 Dec); a Hereford update ([Hereford Times](https://x.com/herefordtimes/status/2130265944601530688), 8 Dec).
-- **Christmas dinner price (24 Nov, just before the window).** [The Grocer](https://x.com/TheGrocer/status/2125171570083504289): "Aldi has announced a Christmas dinner for eight for £10.85, or £1.36 a head. Undercutting Lidl by 26p". This differs from the £8.25 figure in section 3; the two may be different baskets and this has not been reconciled.
+- **Christmas dinner price (24 Nov, just before the window).** [The Grocer](https://x.com/TheGrocer/status/2125171570083504289): "Aldi has announced a Christmas dinner for eight for £10.85, or £1.36 a head. Undercutting Lidl by 26p". This was the opening price; Aldi cut it four more times to £8.05 by 18 Dec (section 3).
 - **Halal trial claim (18 Dec).** [@UKDispatch_](https://x.com/UKDispatch_/status/2133855199488065949) alleged Aldi trialled unlabelled halal food earlier in the year. Partisan account; not confirmed by any outlet found here.
 
 ### Lidl
@@ -148,3 +148,69 @@ Added 26 December 2026. Posts were found by web search limited to x.com and each
 - Clubcard pricing is the sharpest consumer complaint about Tesco on X, alongside the data breach.
 - The 1p veg promotions drew a farmer backlash and a "loss leader" defence in the same day.
 - Aldi's local store announcements get steady regional-press pickup.
+
+## 9. Wider article sweep (added 26 Dec)
+
+A second, wider search added 343 articles from trade press, national and regional news, company press releases, broker notes and farming and legal press. Each is filed as an item in the matching sub-collection. New findings not in sections 1 to 8:
+
+### Tesco
+- **Broker upgrades.** Jefferies upgraded to buy, target 620p from 500p (14 Dec). Citi raised its target to 615p from 545p (10 Dec). Deutsche Bank 600p, JPMorgan 590p, Barclays 600p and names Tesco its preferred UK grocer.
+- **Auror crime platform** rolled out to about 3,000 stores after a trial identified 293 serial offenders (1 Dec).
+- **OpenAI "dots"**: Tesco is a UK launch partner for the ChatGPT shopping assistant, with M&S and John Lewis (2 Dec).
+- **Forced labour case.** The High Court refused to move claims by 129 Burmese workers at a former F&F supplier in Thailand out of England (21 Dec). Tesco denies liability.
+- **Aldi Price Match shrinking.** Tesco's matched lines fell 9.7% (638 to 576) between September and December; Sainsbury's fell 20% (739 to 591). Source: Assosia via Retail Week.
+- **Planning.** Foodrise is threatening a legal challenge to the Devizes store on food emissions grounds. Lidl's second Perth store was re-approved after a Tesco legal challenge.
+- **Prasad on veg.** UK CEO Ashwin Prasad called rivals' 1p veg "headline-grabbing"; Tesco stayed at 8p with Clubcard. Tesco also relaxed veg specs and gave growers financial support (parsnip yields down up to 70%).
+- **Other.** Save-to-Clubcard accessibility settings at self-checkouts. Free click and collect 15 to 18 Dec. Buyback at £925m of £950m. Two recalls (F&F gingerbread wax melts, Penguin Bites). Tesco Ireland €13m pay rise. Wallis is the sole serious bidder for Tesco Hungary.
+- **Reported weakness.** Retail Week (18 Dec) reports Tesco and Sainsbury's cutting staff overtime because festive sales are running behind last year. This is one report and is not confirmed by either company.
+
+### Sainsbury's
+- **Cyber attack** on the Food to Order site (15 Dec): names, addresses, emails and phone numbers may have been accessed. Payment and Nectar data were not.
+- **Share loss.** NIQ: sales down 0.1% in the 12 weeks to 28 Nov, share 14.5% from 14.8%. Worldpanel: 15.7% from 15.9%. Deutsche Bank cut its target to 325p; Barclays downgraded to equal weight.
+- **New chair.** Claudia Arney (Kingfisher chair) joins 1 Jan 2027 and succeeds Martin Scicluna after the July 2027 AGM.
+- **Morrisons merger talk** is back in trade press; Barclays warns it could distract management.
+- Christmas dinner for ten at £11.51 with Nectar. Allianz insurance tie-up through Sainsbury's Money.
+
+### Asda
+- **Potts reset.** Directors ordered onto the shop floor for at least three shifts over Christmas. £2m on 3,500 trolleys and 17,000 baskets. Chief commercial officer Darren Blackhurst to leave in 2027.
+- **Price position.** Which? names Asda cheapest for branded groceries; The Grocer's festive basket has Asda cheapest of the big four at £120.96. Asda started the veg war at 7p with no loyalty card.
+- **Share still falling.** Worldpanel: sales down 0.8%, share 11.2%.
+- 10-year Cranswick deal for 80% British own-label pork from January 2027. Final stage of the £1.2bn equal pay case opened in Manchester.
+
+### Aldi
+- Nine store openings in December; £370m estate investment in 2026 and a record £900m planned for 2027 (1,092 stores now, target 1,500).
+- 4.5% pay rise from February 2027: £14.11 an hour nationally, £15.55 inside the M25.
+- Which? cheapest supermarket in November (£151.14 for 83 items, 74p ahead of Lidl). Share slipped to 10.4% from 10.5%.
+- Deliveroo delivery from 54 stores, national rollout planned for early 2027.
+
+### Lidl
+- **Only grocer to gain share** in the 12 weeks to 29 Nov: 8.5% from 8.1% (Worldpanel).
+- 36 stores to open in 90 days (1,063 by end February). £120m refit of 70+ stores, with AI produce recognition at self-checkouts.
+- Orange-sticker markdowns cut from 50% to 40% from 2 Dec, drawing shopper backlash.
+
+### Morrisons
+- 1p veg for More Card holders, 18 to 27 Dec. Sales up 1.8%, ahead of the market; share 8.3%. IGD says Morrisons has moved into positive net switching.
+- One-hour delivery now from 440+ stores. First chief AI officer appointed.
+- Suppliers are attacking a planned £10-per-case depot rejection charge from January.
+
+### M&S and Ocado
+- **Partnership reset (10 Dec).** Ocado waived its £190.7m claim; new terms, a Merseyside warehouse due 2029 (about £700m of sales capacity), and an option for rapid delivery from M&S stores.
+- **M&S targets the weekly shop.** Grocery sales up 15.6% in the 12 weeks to 29 Nov, record 4.6% share; food boss says sales could more than double; staples priced within a penny of Tesco and Sainsbury's.
+- Ocado is the fastest-growing grocer: sales up 13%, record 2.4% share. Amazon's UK grocery sales are up 13% to £3.25bn and closing on Ocado.
+
+### Waitrose, Co-op and Iceland
+- **Waitrose.** Own label now in 50 overseas markets. Online party food sales up 68% in November. Returning to the Isle of Man. Dunbia becomes sole lamb supplier from February 2027.
+- **Co-op.** Carol Welch (ex AF Blakemore) named group CEO, taking over in April 2027. Welcome franchise to be retired by March 2027. 2,400 reverse vending machines ordered for the deposit return scheme.
+- **Iceland.** Ordered a private jet with a $50m list price. Staff discount raised to 26% for January. New stores in Wuxi (China) and the Falkland Islands.
+
+### Market-wide
+- **Inflation.** Worldpanel grocery inflation 3.2% (from 2.6%); BRC food inflation 3.3%, fresh 3.6%; ONS food CPI 1.5%. The measures differ in method.
+- **Volumes falling.** Sales growth of 1.6% (Worldpanel) or 2.1% (NIQ) is below inflation. ONS food store volumes fell 1.1% in November. IGD expects a flat-volume Christmas.
+- **Footfall and crime.** Footfall on 23 Dec down 5.8% year on year. Shoplifting on Super Saturday up 48% year on year. Retail jobs at a record low of 2.73 million.
+- **Online** at 13.2% of grocery, the highest since 2021.
+- **2027 watch list.** GLP-1 drugs estimated to cut UK grocery spend by about £1bn a year. The Grocer predicts the "big four" label becomes redundant. Trading updates: Sainsbury's and M&S on 8 Jan, Tesco on 14 Jan.
+
+### Limits of the sweep
+- Site-targeted searches were refused for BBC, Guardian, Reuters, FT, Telegraph, This is Money, Standard, Independent and Sky News, so those outlets appear only through syndicated copies.
+- Some items carry only a month, not a day, because the search result showed no exact date. A few may fall just before 26 Nov.
+- Summaries come from search results; the articles were not all opened and read in full.
