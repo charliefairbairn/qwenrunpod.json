@@ -1,7 +1,10 @@
 {
   "permissions": {
     "allow": [
-      "mcp__Zegazone"
+      "mcp__Zegazone",
+      "mcp__Composio",
+      "WebSearch",
+      "WebFetch"
     ],
     "ask": [
       "mcp__Zegazone__collections_delete",
