@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UK sauna market at a glance</title>
+<style>
+  :root{--bg:#ffffff;--ink:#0a0b10;--muted:#5b6170;--line:#e7e9ee;--soft:#f4f5f8;--bar:#3b3bf5;--bar-hl:#0a0b10;--accent:#3b3bf5;--neg:#a3a8b5;--mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.55 Inter,"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum","ss01"}
+  .hero{background:#0a0b10;color:#fff;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:-40% -10% auto auto;width:720px;height:720px;background:radial-gradient(closest-side,rgba(59,59,245,.55),rgba(59,59,245,0) 70%);pointer-events:none}
+  .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;pointer-events:none}
+  .hero .wrap{position:relative;z-index:1;padding-top:64px;padding-bottom:56px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 32px 88px}
+  header{padding:0}
+  .eyebrow{font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;font-size:11.5px;color:#a9b0ff}
+  h1{font-size:clamp(40px,6.4vw,84px);line-height:.98;margin:18px 0 20px;letter-spacing:-.045em;font-weight:700;max-width:900px}
+  .lede{font-size:19px;color:#c3c7d4;max-width:640px;margin:0}
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;border-top:1px solid rgba(255,255,255,.16)}
+  .tile{padding:22px 24px 4px 0;border-right:1px solid rgba(255,255,255,.16);padding-left:24px}
+  .tile:first-child{padding-left:0}.tile:last-child{border-right:0}
+  .tile b{display:block;font-size:54px;line-height:1;letter-spacing:-.045em;font-weight:700}
+  .tile span{display:block;color:#aeb3c2;font-size:13.5px;margin-top:10px;max-width:230px}
+  .verdict{background:var(--soft);border-radius:0;padding:36px 0;margin:0 calc(50% - 50vw);padding-left:calc(50vw - 50%);padding-right:calc(50vw - 50%);border-bottom:1px solid var(--line)}
+  .verdict h2{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:500;margin:0 0 16px}
+  .verdict ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+  .verdict li{margin:0;font-size:14.5px;color:#30343f;border-top:2px solid var(--ink);padding-top:12px}
+  .verdict li b{display:block;font-size:16.5px;letter-spacing:-.01em;color:var(--ink);margin-bottom:4px}
+  section{margin-top:72px}
+  h2{font-size:34px;margin:0 0 6px;letter-spacing:-.035em;font-weight:700;display:flex;align-items:baseline;gap:14px}
+  .num{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--accent);letter-spacing:0}
+  .num::before{content:"0"}
+  h3{font-size:13px;margin:0 0 18px;font-weight:600;letter-spacing:-.005em;color:var(--ink)}
+  .sub{color:var(--muted);font-size:15px;margin:0 0 26px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px}
+  .card:has(> ul),.card:has(> ol){background:var(--soft);border-color:transparent}
+  ul{margin:0;padding:0;list-style:none}
+  .card li{margin:0;padding:10px 0 10px 18px;position:relative;border-bottom:1px solid var(--line)}
+  .card li:last-child{border-bottom:0}
+  .card ul li::before{content:"";position:absolute;left:0;top:19px;width:6px;height:6px;background:var(--accent)}
+  li b{font-weight:650;letter-spacing:-.005em}
+  .src{font-family:var(--mono);color:var(--muted);font-size:11px;margin-top:18px;letter-spacing:.01em}
+  .bars{display:grid;gap:8px}
+  .row{display:grid;grid-template-columns:var(--lab,150px) 1fr;align-items:center;gap:12px;font-size:13.5px}
+  .row .lab{color:#30343f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .track{position:relative;height:16px}
+  .fill{position:absolute;left:0;top:0;bottom:0;background:var(--bar);border-radius:0 3px 3px 0;min-width:2px}
+  .fill.hl{background:var(--bar-hl)}
+  .val{position:absolute;top:-2px;font-size:13px;font-weight:600;color:var(--ink);padding-left:8px;white-space:nowrap}
+  .row:hover .fill{opacity:.8}
+  .div .axis{position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--ink)}
+  .div .fill.negv{background:var(--neg);border-radius:3px 0 0 3px}
+  .cols{display:flex;align-items:flex-end;gap:12px;height:180px;padding-top:24px}
+  .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:13px}
+  .col i{display:block;width:100%;max-width:60px;background:var(--bar);border-radius:3px 3px 0 0}
+  .col.hl i{background:var(--bar-hl)}
+  .col em{font-style:normal;font-weight:600;margin-bottom:5px}
+  .col span{color:var(--muted);margin-top:8px;font-size:12.5px}
+  svg text{font:12.5px Inter,"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;fill:#30343f}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+  .card .steps li{counter-increment:s;padding:14px 0 14px 46px}
+  .steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:15px;font-family:var(--mono);font-size:12.5px;color:var(--accent)}
+  footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  @media (max-width:900px){.grid,.steps{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}.tile{border-right:0;padding-left:0;padding-bottom:18px}.verdict ul{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+<header>
+  <div class="eyebrow">UK sauna business · market research summary · December 2026</div>
+  <h1>The UK sauna market at a glance</h1>
+  <p class="lede">A one-page summary of the full research: how big the market is, who is making money, what it costs, what the rules are and how to launch.</p>
+</header>
+
+<div class="tiles">
+  <div class="tile"><b>882</b><span>sauna-first venues in the UK (Saunista index, October 2026)</span></div>
+  <div class="tile"><b>164+</b><span>new saunas opened in the UK and Ireland in 2026, more than two a week</span></div>
+  <div class="tile"><b>£15</b><span>the most common price for a shared seat; private hire about £95</span></div>
+  <div class="tile"><b>⅓ full</b><span>what a typical sauna sells of the spaces it puts on sale across a year</span></div>
+</div>
+</div></div>
+<div class="wrap">
+<div class="verdict">
+  <h2>The picture in five lines</h2>
+  <ul>
+    <li><b>Demand is real and rising.</b> UK search interest in "sauna" has roughly tripled since 2022.</li>
+    <li><b>Price is fixed by the market</b> at about £15 a seat, so profit is decided by how full each session is.</li>
+    <li><b>Most customers come once.</b> 72% do not return within a year; regulars and memberships have to be built deliberately.</li>
+    <li><b>Planning is the main way sites fail.</b> Being on wheels does not exempt a commercial sauna.</li>
+    <li><b>Start small and reversible.</b> A mobile or container unit at £26,000 to £56,000 on private land, electric where a supply exists.</li>
+  </ul>
+</div>
+
+<section>
+  <h2><span class="num">1</span>Market size and demand</h2>
+  <p class="sub">How many saunas, where they are, and how fast interest is growing.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>UK search interest in "sauna" (Google Trends yearly average, index)</h3>
+      <svg id="trend" viewBox="0 0 520 220" width="100%" role="img" aria-label="Search interest rose from 25.5 in 2022 to 71.3 in 2026"></svg>
+      <div class="src">Source: Saunista Sauna Index, from Google Trends UK. 2026 is to 20 December.</div>
+    </div>
+    <div class="card">
+      <h3>Sauna-first venues per 100,000 people, by region</h3>
+      <div class="bars" id="density" style="--lab:150px"></div>
+      <div class="src">Source: Saunista Sauna Index, October 2026. UK average 1.3.</div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <ul>
+      <li><b>882 UK venues</b> where sauna is the main offer; hotel, gym and spa saunas are not counted.</li>
+      <li><b>Format:</b> 79% wood-fired; barrels 29%, mobile units 22%, horseboxes 12%. 70% have a cold plunge.</li>
+      <li><b>Setting:</b> 30% by the sea, 23% countryside, 22% urban, 16% lake or loch.</li>
+      <li><b>Thin regions:</b> the Midlands, North West, North East and Yorkshire have four to eight times fewer venues per head than the South West.</li>
+      <li><b>Seasonality:</b> demand peaks at New Year and dips in June and July.</li>
+      <li><b>No sauna-only revenue figure exists.</b> IBISWorld's £589.8m covers spas, solariums and massage salons as well.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">2</span>Customers, pricing and occupancy</h2>
+  <p class="sub">What booking data from UK saunas shows about how people actually buy.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Share of saunas by price of a single shared seat</h3>
+      <div class="cols" id="price"></div>
+      <div class="src">Source: Session, "How saunas run in 2026" (12 months to September 2026).</div>
+    </div>
+    <div class="card">
+      <h3>Share of spaces sold, by day of the week</h3>
+      <div class="cols" id="days"></div>
+      <div class="src">Source: Session. Sunday is the fullest day, Friday the quietest.</div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <ul>
+      <li><b>Three in four saunas charge £12 to £19</b> a seat. Sessions are 60 minutes at 64% of saunas.</li>
+      <li><b>Bookings are last-minute:</b> 46% are made within a day; only 1 in 7 more than a week ahead.</li>
+      <li><b>Only 7% of sessions sell out</b> at a typical sauna.</li>
+      <li><b>Retention is the weak point:</b> 72% of customers visit once in twelve months; 5% reach a fifth visit.</li>
+      <li><b>Memberships</b> are typically £40 a month for four sessions. Members visit 7.7 times a year against 1.6 for everyone else.</li>
+      <li><b>Bundles</b> of five or ten sessions (about 18% off) lift visits 1.7 times.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">3</span>Operators and business models</h2>
+  <p class="sub">Who is trading, what they charge and what their filed accounts show.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Latest net assets in filed accounts (£ thousand)</h3>
+      <div class="bars div" id="assets" style="--lab:170px"></div>
+      <div class="src">Source: Companies House filings, latest year filed (2025 to 2026).</div>
+    </div>
+    <div class="card">
+      <ul>
+        <li><b>Models:</b> mobile and beach units, community saunas (CICs), private-cabin sites, urban bathhouses and franchises.</li>
+        <li><b>Prices in the field:</b> £8 a seat at Community Sauna Baths Peckham up to £65 for a drop-in at a premium London club; most charge £12 to £22.</li>
+        <li><b>Only one full profit and loss is public:</b> Bristol Community Sauna CIC turned over £113,305 with a £31,926 surplus in year one.</li>
+        <li><b>Growth is funded without equity:</b> pre-sales, crowdfunding, community shares, Start Up Loans and regional lenders.</li>
+        <li><b>Closures and threats are about planning and leases</b>, not lack of customers. No operator insolvency was found.</li>
+        <li><b>Franchise caution:</b> Saunassa claims 24-month payback and 35% EBITDA; its own trading company filed net liabilities.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">4</span>Costs and economics</h2>
+  <p class="sub">What it costs to open, what it costs to run, and how long payback takes.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Cost to get started, by format (£ thousand, "from" prices)</h3>
+      <div class="bars" id="capex" style="--lab:210px"></div>
+      <div class="src">Sources: supplier price pages and arvo's published budget, December 2026. Unit prices exclude VAT unless marked.</div>
+    </div>
+    <div class="card">
+      <ul>
+        <li><b>A real bathhouse budget:</b> arvo in Walthamstow spent about £125,000 to open, then £40,000 to £50,000 more in six months. Drainage and flooring were the costliest surprise.</li>
+        <li><b>Electricity:</b> small sites paid 32p to 40p per kWh excluding VAT in Q3 2026.</li>
+        <li><b>Firewood:</b> about 1 m³ (around £160) per 40 operating hours; commercial wood heaters last about two years.</li>
+        <li><b>Payback:</b> suppliers quote one to two years, which needs 45% to 72% occupancy and unpaid owner labour. Staffed, our calculation is about three years.</li>
+        <li><b>Break-even check:</b> operators report loans of about £40,000 for a mobile unit; one six-seater must be 30% full just to break even.</li>
+        <li><b>Funding:</b> Start Up Loans of £500 to £25,000 at 7.5% fixed; crowdfunding matched by social lenders.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">5</span>Regulation and compliance</h2>
+  <p class="sub">The rules that decide whether a site survives.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Planning and sites</h3>
+      <ul>
+        <li><b>Wheels are not an exemption.</b> Every mobile-unit case examined involved a planning application.</li>
+        <li><b>The only general exemption is 28 days a year</b>, and it does not apply within the grounds of a building.</li>
+        <li><b>Refusals cluster</b> on protected coast and on neighbour noise or privacy. Opening first and applying later has ended in refusal and enforcement.</li>
+        <li><b>Approvals are usually temporary</b> and for removable structures, often five years.</li>
+        <li><b>Council pitches</b> are let by concession or expression of interest; private land deals are often 10% to 15% of takings.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Licences, safety, insurance and tax</h3>
+      <ul>
+        <li><b>No UK-wide sauna licence.</b> London boroughs license saunas as special treatment premises; some Scottish councils require a public entertainment licence.</li>
+        <li><b>Safety rests on general duties:</b> risk assessment, written fire risk assessment, first aid.</li>
+        <li><b>Smoke control areas:</b> wood may only be burned in a Defra-exempt appliance.</li>
+        <li><b>Cold plunge:</b> empty and disinfect after every user, or filter, disinfect and test.</li>
+        <li><b>Insurance:</b> employers' liability of at least £5m is a legal requirement once you employ anyone. Waivers cannot exclude liability for negligence.</li>
+        <li><b>VAT:</b> sauna sessions are standard-rated; registration threshold £90,000.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">6</span>Launch, operations and marketing</h2>
+  <p class="sub">The sequence that operators and the British Sauna Society describe.</p>
+  <div class="card">
+    <ol class="steps">
+      <li><b>Pick a thin area and test it</b> with local demand checks before buying anything.</li>
+      <li><b>Secure the site first</b> and settle the planning position in writing.</li>
+      <li><b>Start with one small, movable unit</b> on private land; electric where a supply exists.</li>
+      <li><b>Have insurance, risk assessments and booking software</b> in place before the first session.</li>
+      <li><b>Build a waitlist before opening.</b> arvo gathered 2,000 names in five weeks on Instagram and took about £5,000 in 48 hours.</li>
+      <li><b>Market locally:</b> local Facebook groups moved more revenue than a viral TikTok.</li>
+      <li><b>Sell bundles and a membership early</b> to turn first-timers into regulars; expect 24-hour cancellation terms as the norm.</li>
+      <li><b>Fill the quiet slots</b> (Fridays, summer) with events, private hire and partnerships before adding capacity.</li>
+    </ol>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <ul>
+      <li><b>Expect hard work for modest returns at first.</b> The British Sauna Society says most operators find the return lower and the workload higher than expected.</li>
+      <li><b>Staffing:</b> hosts are often self-employed at about £15 an hour, working lone weekend shifts.</li>
+      <li><b>Trends to watch:</b> larger urban bathhouses, lidos adding saunas, guided rituals (Aufguss), and local health referral routes.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>Figures are as of late December 2026. Full detail, worked examples and every source are in the Full Market Research report and the five supporting documents in this collection.</footer>
+
+</div>
+<script>
+(function(){
+  function bars(id,data,max,fmt,hl){
+    var el=document.getElementById(id);
+    data.forEach(function(d){
+      var pct=d[1]/max*78;
+      var r=document.createElement('div');r.className='row';r.title=d[0]+': '+fmt(d[1]);
+      r.innerHTML='<div class="lab">'+d[0]+'</div><div class="track"><div class="fill'+(hl&&hl(d)?' hl':'')+'" style="width:'+pct+'%"></div><div class="val" style="left:'+pct+'%">'+fmt(d[1])+'</div></div>';
+      el.appendChild(r);
+    });
+  }
+  bars('density',[['South West',3.1],['Scotland',3.0],['Wales',2.0],['South East',1.5],['East of England',1.1],['London',0.8],['Yorkshire & Humber',0.8],['Northern Ireland',0.8],['North East',0.7],['East Midlands',0.6],['North West',0.5],['West Midlands',0.4]],3.1,function(v){return v.toFixed(1)});
+  bars('capex',[['Sauna Stable unit',26],['10ft container (Sauna Box)',34],['Horsebox (Sauna Box)',35],['Out of the Valley cabin (inc VAT)',44.8],['12-seat container (inc VAT)',49],['20ft container (Sauna Box)',56],['Urban bathhouse (arvo, to open)',125]],125,function(v){return '£'+v+'k'},function(d){return d[1]===125});
+
+  function cols(id,data,max,hl){
+    var el=document.getElementById(id);
+    data.forEach(function(d){
+      var c=document.createElement('div');c.className='col'+(d[0]===hl?' hl':'');c.title=d[0]+': '+d[1]+'%';
+      c.innerHTML='<em>'+d[1]+'%</em><i style="height:'+(d[1]/max*100)+'%"></i><span>'+d[0]+'</span>';
+      el.appendChild(c);
+    });
+  }
+  cols('price',[['Under £12',6],['£12–15',42],['£16–19',32],['£20–24',3],['£25+',16]],42,'£12–15');
+  cols('days',[['Mon',34],['Tue',32],['Wed',38],['Thu',32],['Fri',28],['Sat',34],['Sun',41]],41,'Sun');
+
+  // diverging net assets
+  (function(){
+    var data=[['Rooftop Saunas',599],['Wild Scottish Sauna',191],['Beach Box Spa',186],['Saunas By The Sea',18],['Saunassa',-11],['Community Sauna CIC',-260]];
+    var el=document.getElementById('assets'),neg=260,pos=599,span=neg+pos,zero=neg/span*82;
+    data.forEach(function(d){
+      var w=Math.abs(d[1])/span*82,isNeg=d[1]<0,left=isNeg?zero-w:zero;
+      var lab=(isNeg?'−£':'£')+Math.abs(d[1])+'k';
+      var r=document.createElement('div');r.className='row';r.title=d[0]+': '+lab;
+      r.innerHTML='<div class="lab">'+d[0]+'</div><div class="track"><div class="axis" style="left:'+zero+'%"></div><div class="fill'+(isNeg?' negv':'')+'" style="left:'+left+'%;width:'+w+'%"></div><div class="val" style="left:'+(isNeg?zero:zero+w)+'%">'+lab+'</div></div>';
+      el.appendChild(r);
+    });
+  })();
+
+  // trend line
+  (function(){
+    var d=[[2022,25.5],[2023,32.7],[2024,42.7],[2025,57],[2026,71.3]],s=document.getElementById('trend'),ns='http://www.w3.org/2000/svg';
+    var L=40,R=490,T=24,B=180,max=80;
+    function x(i){return L+i*(R-L)/(d.length-1)} function y(v){return B-(v/max)*(B-T)}
+    function mk(n,a,t){var e=document.createElementNS(ns,n);for(var k in a)e.setAttribute(k,a[k]);if(t)e.textContent=t;s.appendChild(e);return e}
+    [0,40,80].forEach(function(g){mk('line',{x1:L,x2:R,y1:y(g),y2:y(g),stroke:'#e7e9ee','stroke-width':1});mk('text',{x:L-8,y:y(g)+4,'text-anchor':'end',style:'fill:#666'},g)});
+    var area='M'+x(0)+','+B+' '+d.map(function(p,i){return 'L'+x(i)+','+y(p[1])}).join(' ')+' L'+x(d.length-1)+','+B+' Z';
+    mk('path',{d:area,fill:'#3b3bf5',opacity:.1});
+    mk('path',{d:d.map(function(p,i){return (i?'L':'M')+x(i)+','+y(p[1])}).join(' '),fill:'none',stroke:'#3b3bf5','stroke-width':2,'stroke-linejoin':'round'});
+    d.forEach(function(p,i){
+      var c=mk('circle',{cx:x(i),cy:y(p[1]),r:4.5,fill:'#fff',stroke:'#3b3bf5','stroke-width':2.5});
+      var t=document.createElementNS(ns,'title');t.textContent=p[0]+': '+p[1];c.appendChild(t);
+      mk('text',{x:x(i),y:y(p[1])-12,'text-anchor':'middle',style:'font-weight:600'},p[1]);
+      mk('text',{x:x(i),y:B+20,'text-anchor':'middle',style:'fill:#666'},p[0]);
+    });
+  })();
+})();
+</script>
+</body>
+</html>
