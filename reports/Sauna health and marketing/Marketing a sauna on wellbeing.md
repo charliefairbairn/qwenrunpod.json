@@ -79,7 +79,7 @@ UK advertising, including your website and social media, falls under the CAP Cod
 - "83.5% of regular sauna-goers say they sleep better afterwards (Global Sauna Survey, 2019). Tuesday evening seats are open. Your pillow will thank you."
 - "One 30-minute sauna. Blood pressure down, arteries more relaxed. That is what researchers measured in 102 adults in 2018. Imagine what a weekly habit feels like."
 - "A 2026 study of 1,907 UK sauna users found the wellbeing lift comes from the people as much as the heat. Bring a friend, or meet one here."
-- "In Finland, most people sauna at least once a week. The research on long-term health was done on people with a habit, not a one-off. Five-session passes are on the booking page."
+- "The long-term health research was done on people with a sauna habit, not a one-off visit. Five-session passes are on the booking page."
 - "Hot. Cold. Sea air. No phone signal worth mentioning. See you Sunday."
 
 ### Google Business Profile description

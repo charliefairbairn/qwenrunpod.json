@@ -41,7 +41,7 @@ The core evidence comes from one long-running project, the Kuopio Ischaemic Hear
 
 **What happens in one session.** A single 30-minute sauna at 73°C lowered systolic blood pressure by 7 mmHg and diastolic by 7 mmHg, and made arteries measurably less stiff. Systolic pressure was still lower 30 minutes later [13].
 
-**Why it might work.** Reviews in Mayo Clinic Proceedings point to better blood-vessel function, less arterial stiffness, lower blood pressure and a calmer nervous system [11][12]. Heat raises the heart rate in a way similar to moderate exercise [8].
+**Why it might work.** Reviews in Mayo Clinic Proceedings point to better blood-vessel function, less arterial stiffness, lower blood pressure and a calmer nervous system [11][12].
 
 ## 2. Brain and mental health
 
