@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Zegazone"
+    ],
+    "ask": [
+      "mcp__Zegazone__collections_delete",
+      "mcp__Zegazone__items_delete",
+      "mcp__Zegazone__items_batch_delete",
+      "mcp__Zegazone__libraries_delete",
+      "mcp__Zegazone__publishing_publish"
+    ]
+  }
+}
