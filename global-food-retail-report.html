@@ -1,0 +1,340 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Global food retail: full market report</title><style>.viz-root{color-scheme:light;--bg:#f4f6fa;--surface:#fff;--ink:#191919;--ink2:#5c6470;--line:#e3e7ee;--blue:#257de0;--red:#ec4647;--track:#eef1f6;--hero1:#0b2545;--hero2:#13315c;--accent:#84b9f3}
+@media (prefers-color-scheme:dark){.viz-root{color-scheme:dark;--bg:#121418;--surface:#1b1e24;--ink:#efefef;--ink2:#a3a9b3;--line:#2c313a;--blue:#338ced;--red:#eb6263;--track:#262a32;--hero1:#07172c;--hero2:#0e2748}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:56px 0 40px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(132,185,243,.28),transparent 70%)}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:#9dc8f7;margin:0 0 10px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:0;letter-spacing:-.02em}
+.sub{font-size:20px;color:#cce3fd;margin:10px 0 18px}
+.meta{font-size:14px;color:#c9d6e8;max-width:760px}.meta p{margin:4px 0}.meta strong{color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:28px;position:relative;z-index:1}
+.kpi{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px}
+.kpi b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.01em}.kpi span{display:block;font-size:13px;color:#e4edf8;margin-top:6px}.kpi em{display:block;font-style:normal;font-size:12px;color:#9dc8f7}
+.toc{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+.toc button{font-family:inherit;background:none;cursor:pointer;white-space:nowrap;font-size:13px;color:var(--ink2);text-decoration:none;padding:6px 12px;border-radius:999px;border:1px solid var(--line)}
+.toc button:hover{color:var(--ink);border-color:var(--blue)}
+section{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px 30px;margin:26px 0;scroll-margin-top:64px}
+h2{font-size:26px;margin:0 0 16px;display:flex;align-items:center;gap:12px;letter-spacing:-.01em}
+h2 i{font-style:normal;font-size:14px;width:34px;height:34px;flex:none;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700}
+h3{font-size:18px;margin:26px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+li{margin:7px 0}ul,ol{padding-left:22px}a{color:var(--blue)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14.5px;margin:12px 0}
+th{text-align:left;color:var(--ink2);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px}
+.fig{margin:0 0 20px;border:1px solid var(--line);border-radius:14px;padding:18px 18px 12px;background:var(--surface)}
+figcaption b{display:block;font-size:16px}figcaption span{display:block;font-size:13px;color:var(--ink2);margin-bottom:12px}
+.fnote{font-size:12.5px;color:var(--ink2);margin:10px 0 0}
+.row{display:grid;grid-template-columns:minmax(96px,150px) 1fr 104px;align-items:center;gap:10px;padding:4px 0;font-size:13.5px}
+.row:hover .lab{color:var(--ink)}.lab{color:var(--ink2);text-align:right}.val{font-variant-numeric:tabular-nums;font-weight:600}
+.track{position:relative;height:16px;background:var(--track);border-radius:4px}
+.bar{position:absolute;left:0;top:0;bottom:0;background:var(--blue);border-radius:0 4px 4px 0;min-width:2px}
+.div .bar.neg{background:var(--red);border-radius:4px 0 0 4px}.div .bar.zero{width:2px!important;background:var(--ink2)}
+.zero-line{position:absolute;left:50%;top:-4px;bottom:-4px;width:1px;background:var(--ink2);opacity:.5}
+.refrow{padding:0;height:22px}.refrow .track{background:none;height:22px}
+.ref{position:absolute;top:-150px;height:150px;border-left:2px dashed var(--ink);}
+.ref span{position:absolute;top:152px;left:-40px;width:90px;font-size:12px;font-weight:600;text-align:center;white-space:nowrap}
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--blue);margin-left:8px}
+.timeline li{position:relative;padding:4px 0 14px 22px;margin:0}
+.timeline li:before{content:"";position:absolute;left:-8px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--blue);border:2px solid var(--surface)}
+.timeline time{display:block;font-weight:700}.timeline span{color:var(--ink2)}
+footer{color:var(--ink2);font-size:13px;padding-bottom:40px}
+#tip{position:fixed;pointer-events:none;opacity:0;transition:opacity .1s;background:var(--ink);color:var(--surface);font-size:12.5px;padding:6px 10px;border-radius:8px;z-index:9;max-width:280px}
+@media(max-width:560px){section{padding:20px 16px}.row{grid-template-columns:92px 1fr 70px}}
+.brand{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:14px;padding:12px 18px;margin-bottom:26px;position:relative;z-index:1;box-shadow:0 6px 24px rgba(0,0,0,.25)}.brand svg{height:44px;width:auto;color:#ee1c2e;display:block}.brand span{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#0b2545;font-weight:700;border-left:2px solid #e3e7ee;padding-left:14px}.brand svg{height:34px;width:34px;color:#257de0}.part{margin:56px 0 0;padding-top:28px;border-top:3px solid currentColor}.part:first-child{border-top:0;margin-top:0}.eyebrow2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.7;margin:0 0 8px}.kpis.inl{margin:18px 0 0}.kpis.inl .kpi{background:var(--surface);border:1px solid var(--line)}.kpis.inl .kpi b{color:var(--ink)}.kpis.inl .kpi span{color:var(--ink)}.kpis.inl .kpi em{color:var(--ink2)}.part,section{scroll-margin-top:64px}.toc .pt{font-weight:700}.timeline em{opacity:.7;font-style:normal;font-size:.92em}</style></head><body class="viz-root">
+<header class="hero"><div class="wrap"><div class="brand"><svg viewBox="0 0 48 48" role="img" aria-label="Globe"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="20"/><ellipse cx="24" cy="24" rx="9" ry="20"/><path d="M4 24h40M7.5 13h33M7.5 35h33M24 4v40"/></g></svg><span>Global food retail</span></div><p class="eyebrow">World view · Full market report</p><h1>Global food retail</h1><p class="sub">27 November to 27 December 2026</p><div class="meta"><p>Research date: 27 December 2026. Window: 27 November to 27 December 2026, with still-relevant earlier items marked "background". 724 sources are filed in the Zegazone collection "Global Food Retail Research", one item per source, in nine sub-collections.</p>
+<p><strong>How to read this.</strong> Every figure comes from a search-result summary of the named source; article pages could not be opened in this run, so nothing here was checked against the full text. Items marked "unverified" come from X posts or single sources with no outlet confirmation. X was sampled, not searched in full. YouTube could not be opened, so its 12 items rest on titles and snippets only.</p></div>
+<div class="kpis"><div class="kpi"><b>724</b><span>Sources filed</span><em>one item each, nine sub-collections</em></div><div class="kpi"><b>14m</b><span>Woolworths customer records accessed</span><em>online shut from 8 Dec</em></div><div class="kpi"><b>+11.0%</b><span>Costco comparable sales</span><em>quarter to November</em></div><div class="kpi"><b>9.04%</b><span>India food inflation</span><em>against −3.7% in China</em></div><div class="kpi"><b>25,000</b><span>Oxxo stores</span><em>reached 9 Dec</em></div><div class="kpi"><b>67</b><span>Homeplus hypermarkets suspended</span><em>South Korea, from 27 Nov</em></div></div></div></header>
+<nav class="toc"><div class="wrap"><button type="button" data-go="a1">1. The short version</button><button type="button" data-go="a2">2. Food prices and the consumer</button><button type="button" data-go="a3">3. North America</button><button type="button" data-go="a4">4. Europe</button><button type="button" data-go="a5">5. Asia</button><button type="button" data-go="a6">6. Australia and New Zealand</button><button type="button" data-go="a7">7. Latin America</button><button type="button" data-go="a8">8. Middle East and Africa</button><button type="button" data-go="a9">9. Cross-border themes</button><button type="button" data-go="a10">10. What X and YouTube added</button><button type="button" data-go="a11">11. Not found or not verified</button><button type="button" data-go="b0" class="pt">Mergers and acquisitions</button><button type="button" data-go="c0" class="pt">Laws and regulation</button></div></nav><main class="wrap"><div class="part" id="a0"><p class="eyebrow2">Market summary</p></div><section id="a1"><h2><i>1</i>The short version</h2><figure class="fig"><figcaption><b>Sources filed, by sub-collection</b><span>Number of items</span></figcaption><div class="bars"><div class="row" data-tip="North America: 140"><div class="lab">North America</div><div class="track"><div class="bar" style="width:93.33%"></div></div><div class="val">140</div></div><div class="row" data-tip="Europe: 117"><div class="lab">Europe</div><div class="track"><div class="bar" style="width:78.00%"></div></div><div class="val">117</div></div><div class="row" data-tip="Asia: 105"><div class="lab">Asia</div><div class="track"><div class="bar" style="width:70.00%"></div></div><div class="val">105</div></div><div class="row" data-tip="Laws and Regulation: 94"><div class="lab">Laws and Regulation</div><div class="track"><div class="bar" style="width:62.67%"></div></div><div class="val">94</div></div><div class="row" data-tip="Mergers and Acquisitions: 87"><div class="lab">Mergers and Acquisitions</div><div class="track"><div class="bar" style="width:58.00%"></div></div><div class="val">87</div></div><div class="row" data-tip="Australia and New Zealand: 64"><div class="lab">Australia and New Zealand</div><div class="track"><div class="bar" style="width:42.67%"></div></div><div class="val">64</div></div><div class="row" data-tip="Latin America: 56"><div class="lab">Latin America</div><div class="track"><div class="bar" style="width:37.33%"></div></div><div class="val">56</div></div><div class="row" data-tip="Middle East and Africa: 40"><div class="lab">Middle East and Africa</div><div class="track"><div class="bar" style="width:26.67%"></div></div><div class="val">40</div></div><div class="row" data-tip="Global and market-wide: 21"><div class="lab">Global and market-wide</div><div class="track"><div class="bar" style="width:14.00%"></div></div><div class="val">21</div></div></div></figure><ul>
+<li><strong>The biggest single event was the Woolworths cyberattack in Australia.</strong> Online shopping and most rewards services shut from 8 December, a database covering up to 14 million customers was accessed, and about A$180m of sales were lost in six days. Coles gained nearly A$360m of extra sales in two weeks.</li>
+<li><strong>Food inflation has split the world in three.</strong> High in India (9.04%), the Philippines (rice +19.8%), Nigeria (17.94%) and Brazil (biggest monthly rise since April 2022). Moderate in the US (3.1%), UK (3.2–3.3%) and New Zealand (3.2%). Low or negative in the euro area (1.7%), Canada (1.5%), South Africa (1.2%) and China (−3.7%).</li>
+<li><strong>Volume is weak almost everywhere.</strong> US holiday retail dollars rose but units fell; Mexico had its weakest November in 12 years in real terms; only 13% of German retailers were satisfied with Christmas trading; Kroger, Empire and Sprouts all reported flat or falling like-for-like sales.</li>
+<li><strong>Costco and the discounters keep winning.</strong> Costco comps +11.0%; Dollar General raised guidance; Oxxo reached 25,000 stores; BİM, D1, Tiendas 3B and Aldi keep adding stores.</li>
+<li><strong>Supplier stand-offs are open warfare in Europe.</strong> Intermarché's buying centre stopped ordering some multinational lines; Edeka stopped reordering Tempo and Zewa; French suppliers want about 7% and retailers offer far less.</li>
+<li><strong>Two large deals moved.</strong> Couche-Tard completed its takeover of Poland's Żabka (about €6.9bn). DoorDash's roughly $17bn Instacart deal drew a second request from the US Justice Department.</li>
+<li><strong>Regulators are targeting pricing practices.</strong> Australia's Federal Court found Woolworths' "Prices Dropped" tickets misleading; Poland charged Żabka and Dino over promotions; US states and cities are legislating on personalised pricing and electronic shelf labels.</li>
+<li><strong>Distress cases:</strong> Homeplus (South Korea) suspended all 67 hypermarkets; Spar (South Africa) reported earnings down about 70%; GPA (Brazil) and Casino (France) are restructuring debt.</li>
+</ul></section><section id="a2"><h2><i>2</i>Food prices and the consumer</h2><div class="grid2"><figure class="fig"><figcaption><b>Food inflation by market</b><span>% year on year, November 2026 unless stated</span></figcaption><div class="bars div"><div class="row" data-tip="Nigeria: +17.94%"><div class="lab">Nigeria</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:49.83%"></div></div><div class="val">+17.94%</div></div><div class="row" data-tip="India: +9.04%"><div class="lab">India</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:25.11%"></div></div><div class="val">+9.04%</div></div><div class="row" data-tip="Philippines: +5.80%"><div class="lab">Philippines</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:16.11%"></div></div><div class="val">+5.80%</div></div><div class="row" data-tip="Mexico: +4.91%"><div class="lab">Mexico</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:13.64%"></div></div><div class="val">+4.91%</div></div><div class="row" data-tip="Thailand: +3.58%"><div class="lab">Thailand</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:9.94%"></div></div><div class="val">+3.58%</div></div><div class="row" data-tip="Australia (Oct): +3.50%"><div class="lab">Australia (Oct)</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:9.72%"></div></div><div class="val">+3.50%</div></div><div class="row" data-tip="UK (BRC): +3.30%"><div class="lab">UK (BRC)</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:9.17%"></div></div><div class="val">+3.30%</div></div><div class="row" data-tip="New Zealand: +3.20%"><div class="lab">New Zealand</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:8.89%"></div></div><div class="val">+3.20%</div></div><div class="row" data-tip="United States: +3.10%"><div class="lab">United States</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:8.61%"></div></div><div class="val">+3.10%</div></div><div class="row" data-tip="Spain: +2.10%"><div class="lab">Spain</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:5.83%"></div></div><div class="val">+2.10%</div></div><div class="row" data-tip="Euro area: +1.70%"><div class="lab">Euro area</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:4.72%"></div></div><div class="val">+1.70%</div></div><div class="row" data-tip="Canada: +1.50%"><div class="lab">Canada</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:4.17%"></div></div><div class="val">+1.50%</div></div><div class="row" data-tip="France: +1.30%"><div class="lab">France</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:3.61%"></div></div><div class="val">+1.30%</div></div><div class="row" data-tip="South Africa: +1.20%"><div class="lab">South Africa</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:3.33%"></div></div><div class="val">+1.20%</div></div><div class="row" data-tip="Germany: +0.80%"><div class="lab">Germany</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:2.22%"></div></div><div class="val">+0.80%</div></div><div class="row" data-tip="China: -3.70%"><div class="lab">China</div><div class="track"><div class="zero-line"></div><div class="bar neg" style="right:50%;width:10.28%"></div></div><div class="val">-3.70%</div></div></div><p class=fnote>Blue is rising prices, red is falling. Measures differ by country. Brazil is left out because only its monthly figure (+1.70%) was found.</p></figure><figure class="fig"><figcaption><b>FAO food price sub-indices</b><span>% change on the month, November 2026</span></figcaption><div class="bars div"><div class="row" data-tip="Rice: +4.8%"><div class="lab">Rice</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:24.00%"></div></div><div class="val">+4.8%</div></div><div class="row" data-tip="Cereals: -2.8%"><div class="lab">Cereals</div><div class="track"><div class="zero-line"></div><div class="bar neg" style="right:50%;width:14.00%"></div></div><div class="val">-2.8%</div></div><div class="row" data-tip="Sugar: -9.7%"><div class="lab">Sugar</div><div class="track"><div class="zero-line"></div><div class="bar neg" style="right:50%;width:48.50%"></div></div><div class="val">-9.7%</div></div></div><p class=fnote>The overall index was 132.0, down 1.3% on the month and up 5.4% on the year.</p></figure></div><p>November 2026 figures, released in December.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Market</th>
+<th>Food inflation</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>India</td>
+<td>9.04%</td>
+<td>CPI 6.17%, above the central bank's 6% ceiling; onions +117.87%</td>
+</tr>
+<tr>
+<td>Nigeria</td>
+<td>17.94%</td>
+<td></td>
+</tr>
+<tr>
+<td>Philippines</td>
+<td>5.8%</td>
+<td>Headline 7.4%; rice +19.8%</td>
+</tr>
+<tr>
+<td>Mexico</td>
+<td>4.91%</td>
+<td>Fruit and vegetables +17.9%</td>
+</tr>
+<tr>
+<td>Brazil</td>
+<td>+1.70% on the month</td>
+<td>Biggest monthly rise since April 2022; IPCA 4.82%</td>
+</tr>
+<tr>
+<td>Thailand</td>
+<td>3.58%</td>
+<td></td>
+</tr>
+<tr>
+<td>Australia</td>
+<td>3.5% (October)</td>
+<td>CPI 4.9%</td>
+</tr>
+<tr>
+<td>UK</td>
+<td>3.2–3.3%</td>
+<td>Worldpanel 3.2%, BRC 3.3%; ONS measures 1.5%</td>
+</tr>
+<tr>
+<td>New Zealand</td>
+<td>3.2%</td>
+<td></td>
+</tr>
+<tr>
+<td>United States</td>
+<td>3.1% (food at home)</td>
+<td>+0.6% on the month; tomatoes +24%; restaurants +3.9%</td>
+</tr>
+<tr>
+<td>Spain</td>
+<td>2.1%</td>
+<td>CPI 4.0%</td>
+</tr>
+<tr>
+<td>Euro area</td>
+<td>1.7% (food, alcohol, tobacco)</td>
+<td>Headline 3.7%; unprocessed food 5.1%</td>
+</tr>
+<tr>
+<td>Canada</td>
+<td>1.5%</td>
+<td></td>
+</tr>
+<tr>
+<td>France</td>
+<td>1.3%</td>
+<td></td>
+</tr>
+<tr>
+<td>South Africa</td>
+<td>1.2%</td>
+<td></td>
+</tr>
+<tr>
+<td>Germany</td>
+<td>0.8%</td>
+<td>Eggs +15.5%, butter −3.4%</td>
+</tr>
+<tr>
+<td>China</td>
+<td>−3.7%</td>
+<td>CPI 0.6%; pork −9.0%, vegetables −23.6%</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>FAO Food Price Index:</strong> 132.0 in November, down 1.3% on the month, up 5.4% on the year. Sugar −9.7%, cereals −2.8%, rice +4.8%; vegetable oils 20.2% above a year ago.</li>
+<li><strong>Commodities:</strong> cocoa about $5,760 a tonne on 21 December, the highest since October. Arabica near $2.80 a pound. Italian extra virgin olive oil about €3.98 a kilo, down 42.3% on the year. US wholesale eggs fell from 147 to 101 cents a dozen in December.</li>
+<li><strong>Confidence:</strong> US Conference Board index fell 10.2 points to 92.2. Mastercard put US holiday sales at +5.7% (1 November to 20 December), about half of it price.</li>
+<li><strong>Outlook for 2027:</strong> Circana expects US food and beverage dollar sales +1.5% to 3.5% with flat or falling volumes. Canada's Food Price Report forecasts +1.5% to 3.5%. Kroger expects grocery inflation to worsen. El Niño and diesel are the cited risks.</li>
+</ul></section><section id="a3"><h2><i>3</i>North America</h2><figure class="fig"><figcaption><b>Like-for-like sales growth, latest quarter</b><span>%; periods differ by company</span></figcaption><div class="bars div"><div class="row" data-tip="Costco: +11.0%"><div class="lab">Costco</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:47.83%"></div></div><div class="val">+11.0%</div></div><div class="row" data-tip="Dollar General: +3.1%"><div class="lab">Dollar General</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:13.48%"></div></div><div class="val">+3.1%</div></div><div class="row" data-tip="Walmart US: +2.9%"><div class="lab">Walmart US</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:12.61%"></div></div><div class="val">+2.9%</div></div><div class="row" data-tip="Loblaw (food): +0.6%"><div class="lab">Loblaw (food)</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:2.61%"></div></div><div class="val">+0.6%</div></div><div class="row" data-tip="Kroger: +0.1%"><div class="lab">Kroger</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:0.43%"></div></div><div class="val">+0.1%</div></div><div class="row" data-tip="Empire (food): -0.5%"><div class="lab">Empire (food)</div><div class="track"><div class="zero-line"></div><div class="bar neg" style="right:50%;width:2.17%"></div></div><div class="val">-0.5%</div></div><div class="row" data-tip="Sprouts (guidance): −2% to −4%"><div class="lab">Sprouts (guidance)</div><div class="track"><div class="zero-line"></div><div class="bar neg" style="right:50%;width:13.04%"></div></div><div class="val">−2% to −4%</div></div></div><p class=fnote>Sprouts is its own fourth-quarter guidance range, shown at the midpoint.</p></figure><ul>
+<li><strong>Walmart</strong> (background, 19 November): Q3 revenue $188.8bn (+5.2%), US comps +2.9%, e-commerce +23%, guidance raised. In December it ran a 26-item holiday basket for $35, 12% below last year, and is pushing grocery share with rollbacks, its Sparky assistant and a Walmart+ and Sam's Club Plus bundle.</li>
+<li><strong>Costco</strong> (10 December): net sales $74.36bn (+12.7%), comps +11.0% (US +12.2%, Canada +5.9%), 84.6m paid members. Earnings per share of $5.66 included $0.26 from tariff refunds.</li>
+<li><strong>Kroger</strong> (3 December): identical sales excluding fuel +0.1% against about 0.6% expected; sales $34.9bn; new $2bn buyback. Backlash over 3,000 US corporate job cuts alongside a Bangalore hub. Its $1.65bn Giant Eagle deal is still under review.</li>
+<li><strong>Target:</strong> its largest food reset in a decade (14 December); Good &amp; Gather is nearing $4bn.</li>
+<li><strong>Amazon:</strong> same-day fresh grocery now in more than 3,000 US cities, up from 2,300.</li>
+<li><strong>DoorDash and Instacart:</strong> the roughly $17bn deal drew a Justice Department second request; close expected late 2027 or the first half of 2028.</li>
+<li><strong>Others:</strong> Dollar General Q3 sales +4.5%, comps +3.1%, guidance raised. Sprouts guides Q4 comps of −2% to −4%. UNFI sales −0.8%. Hy-Vee is buying 10 Price Chopper stores.</li>
+<li><strong>SNAP:</strong> participation is sharply down and 23 states hold purchase waivers; one estimate puts the hit to retail spending at $10bn a year.</li>
+<li><strong>Structural:</strong> private label at 23.7% of US units; 22% of US households use GLP-1 drugs and their grocery spend is down 3.8% (Numerator); AI-referred traffic to US retail sites rose 91% on Cyber Monday.</li>
+<li><strong>Canada:</strong> Empire (10 December) food same-store sales −0.5% and its earnings growth outlook withdrawn. Loblaw Q3 food comps +0.6%. Metro Q4 profit −7% after a strike.</li>
+</ul></section><section id="a4"><h2><i>4</i>Europe</h2><figure class="fig"><figcaption><b>French supplier talks: the gap</b><span>% price rise for 2027</span></figcaption><div class="bars"><div class="row" data-tip="Some suppliers, per Leclerc: 11.0% · 10–12%"><div class="lab">Some suppliers, per Leclerc</div><div class="track"><div class="bar" style="width:91.67%"></div></div><div class="val">11.0%</div></div><div class="row" data-tip="Manufacturers&#x27; average ask: 7.0% · about 7%"><div class="lab">Manufacturers&#x27; average ask</div><div class="track"><div class="bar" style="width:58.33%"></div></div><div class="val">7.0%</div></div><div class="row" data-tip="Carrefour expects on shelf: 3.5% · 3–4%"><div class="lab">Carrefour expects on shelf</div><div class="track"><div class="bar" style="width:29.17%"></div></div><div class="val">3.5%</div></div></div><p class=fnote>Ranges are shown at their midpoint. Talks close on 1 March 2027.</p></figure><ul>
+<li><strong>France:</strong> annual supplier talks opened on 1 December. Carrefour expects shelf prices up 3–4% from April; manufacturers are asking about 7% on average; Leclerc says some want 10–12% and "won't get them". Intermarché confirmed on 23 December that its Everest buying centre stopped ordering some multinational lines (press names Danone, Magnum, Mondelez and Kronenbourg; not officially confirmed).</li>
+<li><strong>Germany:</strong> Edeka stopped reordering Essity's Tempo and Zewa in a price dispute (23 December). Aldi cut prices on 20 own-label items from 7 December. Rewe withdrew its filing for 36 Feneberg stores after cartel office concerns. Schwarz is investing more than €250m in ice-cream production. Metro's sales fell 6.3% to about €30.4bn after losing its Russian business.</li>
+<li><strong>Poland:</strong> Couche-Tard completed the Żabka takeover on 10 December. The consumer watchdog charged Żabka and Dino on 14 December over misleading promotions (charges, not fines). A Biedronka strike referendum over a PLN 1,000 rise has no known outcome.</li>
+<li><strong>Benelux:</strong> Colruyt first-half operating profit +15.5% but full-year guidance cut 5–10%. Ahold Delhaize (background): an October cyberattack costs €200–250m of Q4 sales; €1bn buyback for 2027.</li>
+<li><strong>Southern Europe:</strong> Mercadona will raise pay 6.5% plus inflation for 2027 and share €1.3bn with staff. Conad's preliminary 2026 revenue is €22.6bn (+4%). Lidl opened 11 Spanish stores in November.</li>
+<li><strong>Nordics:</strong> Kesko's November grocery sales +4.8%.</li>
+<li><strong>Türkiye and Russia:</strong> BİM's trailing profit is TL 34.7bn against Migros's TL 5.7bn. Magnit's shares hit a 17-year low.</li>
+<li><strong>UK (brief; covered in "Tesco's Research"):</strong> grocery inflation 3.2%; Tesco 28.0% share, Lidl 8.5%, Ocado a record 2.4%. Sainsbury's disclosed a Food to Order data breach (15 December).</li>
+</ul></section><section id="a5"><h2><i>5</i>Asia</h2><figure class="fig"><figcaption><b>India quick commerce: orders in the last financial year</b><span>Millions of orders</span></figcaption><div class="bars"><div class="row" data-tip="Blinkit: 916.6m"><div class="lab">Blinkit</div><div class="track"><div class="bar" style="width:96.48%"></div></div><div class="val">916.6m</div></div><div class="row" data-tip="Zepto: 640.2m"><div class="lab">Zepto</div><div class="track"><div class="bar" style="width:67.39%"></div></div><div class="val">640.2m</div></div><div class="row" data-tip="Swiggy Instamart: 412.2m"><div class="lab">Swiggy Instamart</div><div class="track"><div class="bar" style="width:43.39%"></div></div><div class="val">412.2m</div></div></div><p class=fnote>Source: Business Today, 12 December.</p></figure><ul>
+<li><strong>China:</strong> retail sales +0.5% in November, missing forecasts; FMCG value +0.1% over three quarters. Meituan's Q3 revenue rose 21.6% but profit missed; Xiaoxiang Supermarket is in 85 cities. Walmart China has 271 supermarkets and 71 Sam's Clubs. Background: Hema closed 21 stores in 2026; Aldi passed 120 stores.</li>
+<li><strong>India:</strong> Blinkit handled 916.6m orders in the last financial year, against 640.2m for Zepto and 412.2m for Instamart. Blinkit is profitable; Instamart loses ₹895 crore a quarter. Small-retailer body FRAI wants a ₹1,000 minimum order on quick-commerce apps. DMart opened its 523rd store. Zepto's IPO has slipped to February–May 2027.</li>
+<li><strong>South Korea:</strong> Homeplus suspended all 67 hypermarkets from 27 November after running out of cash for stock. Emart opened its 25th Traders warehouse club. Coupang (background) was fined 300.8bn won over delivery-app terms on top of a 624.7bn won data-breach fine.</li>
+<li><strong>Japan:</strong> thin in-window news. Core inflation 2.6%. Parliament voted to cut consumption tax on food from 8% to 1% from April 2027. Background: convenience-store visits are down 16 straight months; the 7-Eleven Inc IPO is delayed to fiscal 2027.</li>
+<li><strong>South-east Asia:</strong> CP Axtra held 59.1% of Thai grocery e-commerce in 2025. Big C plans 12bn–14bn baht of investment for 2027. Background: Sheng Siong, DFI and Puregold all grew profit.</li>
+</ul></section><section id="a6"><h2><i>6</i>Australia and New Zealand</h2><div class="grid2"><figure class="fig"><figcaption><b>The Woolworths outage, in sales</b><span>A$ million</span></figcaption><div class="bars div"><div class="row" data-tip="Coles, extra sales 8–22 Dec: about +A$360m"><div class="lab">Coles, extra sales 8–22 Dec</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:47.37%"></div></div><div class="val">about +A$360m</div></div><div class="row" data-tip="Woolworths, lost sales 8–13 Dec: about −A$180m"><div class="lab">Woolworths, lost sales 8–13 Dec</div><div class="track"><div class="zero-line"></div><div class="bar neg" style="right:50%;width:23.68%"></div></div><div class="val">about −A$180m</div></div></div><p class=fnote>The two periods differ: six days for Woolworths, two weeks for Coles.</p></figure><figure class="fig"><figcaption><b>Christmas basket</b><span>A$; lower is cheaper</span></figcaption><div class="bars"><div class="row" data-tip="Woolworths: A$151.07"><div class="lab">Woolworths</div><div class="track"><div class="bar" style="width:94.42%"></div></div><div class="val">A$151.07</div></div><div class="row" data-tip="Coles: A$151.78"><div class="lab">Coles</div><div class="track"><div class="bar" style="width:94.86%"></div></div><div class="val">A$151.78</div></div><div class="row" data-tip="Aldi: A$140.30"><div class="lab">Aldi</div><div class="track"><div class="bar" style="width:87.69%"></div></div><div class="val">A$140.30</div></div></div></figure></div><ul>
+<li><strong>Woolworths cyberattack:</strong> first incident announced 4 December; a second on 8 December shut online shopping (supermarkets, BIG W, MILKRUN and New Zealand) and most Everyday Rewards services. Woolworths told the stock exchange it lost about A$180m of group sales for 8–13 December, about A$140m of it in Australian Food. Online returns in stages in 2027. Stores stayed open. Unverified: claims that 10.3m records are for sale.</li>
+<li><strong>Coles:</strong> withdrew its first-half supermarket profit guidance on 23 December because of the disruption at its rival, estimating nearly A$360m of extra sales for 8–22 December. Its investor day set out about 45 new stores, 150 refurbishments and more than A$1bn of savings.</li>
+<li><strong>Pricing cases:</strong> the Federal Court found all 12 sampled Woolworths "Prices Dropped" tickets misleading (4 December; penalty hearing 5 February 2027). Coles lost a similar case in May.</li>
+<li><strong>Metcash:</strong> half-year revenue about A$10.0bn (+4.5%); underlying profit −4.7%.</li>
+<li><strong>Aldi:</strong> cheapest Christmas basket at A$140.30, against A$151.07 at Woolworths and A$151.78 at Coles.</li>
+<li><strong>New Zealand:</strong> the High Court found errors in the Commerce Commission's refusal of the Foodstuffs merger and sent it back, without granting clearance (sources give 15 or 18 December).</li>
+</ul></section><section id="a7"><h2><i>7</i>Latin America</h2><figure class="fig"><figcaption><b>Mexico: November same-store sales</b><span>% year on year</span></figcaption><div class="bars div"><div class="row" data-tip="Nominal: +0.20%"><div class="lab">Nominal</div><div class="track"><div class="zero-line"></div><div class="bar pos" style="left:50%;width:2.50%"></div></div><div class="val">+0.20%</div></div><div class="row" data-tip="Self-service stores: -1.60%"><div class="lab">Self-service stores</div><div class="track"><div class="zero-line"></div><div class="bar neg" style="right:50%;width:20.00%"></div></div><div class="val">-1.60%</div></div><div class="row" data-tip="Real terms: -3.45%"><div class="lab">Real terms</div><div class="track"><div class="zero-line"></div><div class="bar neg" style="right:50%;width:43.12%"></div></div><div class="val">-3.45%</div></div></div><p class=fnote>The weakest November in 12 years, according to the retailers' association.</p></figure><ul>
+<li><strong>Mexico:</strong> same-store sales for November rose 0.2% nominal, down 3.45% in real terms, the weakest November in 12 years. Oxxo reached 25,000 stores while closing about 250 in the second half. FEMSA's Bara discount chain reached 1,000 stores. Walmex has 3,389 stores and plans 1,500 more through 2029.</li>
+<li><strong>Brazil:</strong> GPA is restructuring debt, expecting net debt to fall from R$3.2bn to R$822m. Assaí will cut store hours from January. Household consumption rose 5.98% in November.</li>
+<li><strong>Elsewhere:</strong> Cencosud's Q3 revenue rose 9.2% but EBITDA fell 5.2%. Discounter D1 outsells Éxito in Colombia. Argentine supermarket sales are falling. In Peru, InRetail is buying Oechsle and Promart for US$355m.</li>
+</ul></section><section id="a8"><h2><i>8</i>Middle East and Africa</h2><p>In-window news was thin (nine items).</p>
+<ul>
+<li><strong>Spar (South Africa):</strong> profit warning on 27 November; headline earnings down about 70% to R235m, operating profit down 29%, and a near covenant breach. It calls 2027 a "rebuilding" year.</li>
+<li><strong>South African consumer:</strong> food prices are reshaping festive spending.</li>
+<li><strong>Background:</strong> Shoprite opened a net 71 stores in four months and its Sixty60 delivery sales rose 33.4%. Pick n Pay's half-year loss was R299m. Lulu's Q3 net income fell 19.1%. Talabat's Q3 order value rose 16%. Kenyan shares: Naivas 31%, Quickmart 15%, Carrefour 14%.</li>
+</ul></section><section id="a9"><h2><i>9</i>Cross-border themes</h2><ul>
+<li><strong>Cyberattacks on grocers</strong> are now a trading risk: Woolworths, Ahold Delhaize (October), Sainsbury's (data breach) and Pick n Pay (online services down, 12 December).</li>
+<li><strong>Retailer versus brand:</strong> delistings in France and Germany; own-label price cuts at Aldi; Target and Walmart investing in own brands.</li>
+<li><strong>Quick commerce is consolidating around the profitable few:</strong> Blinkit in India, Meituan in China, DoorDash in the US.</li>
+<li><strong>Convenience is where the deals are:</strong> Żabka, Oxxo, 7-Eleven.</li>
+<li><strong>Retail media:</strong> forecast at $223.4bn globally in 2027 (WARC).</li>
+<li><strong>Trade and shipping:</strong> the EU Deforestation Regulation applies from 30 December 2026; Drewry's container index was $4,358 on 10 December.</li>
+</ul>
+<p>Mergers and acquisitions, and laws and regulation, have their own summaries in their sub-collections.</p></section><section id="a10"><h2><i>10</i>What X and YouTube added</h2><ul>
+<li>56 X posts were read in full through X's public embed service; 12 YouTube items rest on search snippets only.</li>
+<li>The Woolworths outage dominated: ABC News, 7NEWS ("broken its supply chain", bare shelves), the Sydney Morning Herald ("running on Google Sheets") and CNN (shelves filled with random stock and apology notes).</li>
+<li>Kroger's job cuts drew political criticism from both parties.</li>
+<li>Unverified claims seen only on X: a US Labor Department freeze on Kroger green-card sponsorships; a senator threatening to oppose the Giant Eagle deal; 11m Sam's Club China records leaked.</li>
+<li>Sentiment only: US searches for "can't afford food" at a record; shrinkflation and self-checkout complaints.</li>
+</ul></section><section id="a11"><h2><i>11</i>Not found or not verified</h2><ul>
+<li>Final Christmas trading figures for any market, and December inflation data (due January 2027).</li>
+<li>In-window news for Whole Foods, Aldi US, Albertsons, Reliance Retail, Seven &amp; i, Aeon, Lotte, Majid Al Futtaim, Shoprite, Carrefour group results, Auchan, Casino and most Nordic and Swiss chains.</li>
+<li>November market-share data for France, Spain, the Netherlands and Portugal.</li>
+<li>The Biedronka strike vote result; the outcome of India's 16 December rice export review; whether Pangdonglai's flagship closed.</li>
+<li>Türkiye beyond BİM and Migros, Egypt and Nigeria were barely covered.</li>
+<li>Source conflicts: US produce inflation (7.4% against 6.7%); Metcash profit figures; the date of the New Zealand ruling.</li>
+</ul></section><div class="part" id="b0"><p class="eyebrow2">Mergers and acquisitions</p><p>Research date: 27 December 2026. Main window: 27 November to 27 December 2026, plus earlier 2026 deals that are still live (marked "background"). 87 sources are filed in the Zegazone collection "Mergers and Acquisitions" under "Global Food Retail Research".</p>
+<p>Each line is marked <strong>Confirmed</strong>, <strong>Reported</strong> (press report, not confirmed by the companies) or <strong>Opinion</strong>. Every item rests on search-result summaries; article pages could not be opened in this run.</p><div class="kpis inl"><div class="kpi"><b>€6.9bn</b><span>Couche-Tard buys Żabka</span><em>completed 10 Dec</em></div><div class="kpi"><b>$17bn</b><span>DoorDash and Instacart</span><em>second request, 22 Dec</em></div><div class="kpi"><b>$1.65bn</b><span>Kroger and Giant Eagle</span><em>still under review</em></div><div class="kpi"><b>1tn won</b><span>Homeplus sale</span><em>reported bid</em></div></div></div><section id="b1"><h2><i>1</i>The short version</h2><ul>
+<li>The largest completed deal in the window is <strong>Couche-Tard's takeover of Żabka</strong> in Poland (about €6.9bn).</li>
+<li>The largest pending deal is <strong>DoorDash's purchase of Instacart</strong> (about $17bn), now in an extended US antitrust review.</li>
+<li>Competition authorities are blocking small local deals: Germany (Rewe and Feneberg), Australia (Coles and Woolworths store purchases), New Zealand (Foodstuffs).</li>
+<li>Distress is driving the rest: Homeplus, Casino, GPA, Winn-Dixie and Carrefour's country exits.</li>
+</ul></section><section id="b2"><h2><i>2</i>Europe</h2><ul>
+<li><strong>Confirmed, 10 Dec.</strong> Couche-Tard settled its tender offer for Żabka: 958.7m shares at PLN 32 for 95.58%, about €6.88bn, funded with about €6.8bn of acquisition debt. It gains more than 13,500 stores and plans a squeeze-out and Warsaw delisting. Tomasz Blicharski is Żabka chief executive from 10 December.</li>
+<li><strong>Confirmed, 14 Dec.</strong> Rewe withdrew its merger filing for 36 Feneberg stores after the Bundeskartellamt's in-depth review raised concerns in three local markets. Background: Rewe was cleared for 38 plus up to seven Tegut stores, and Edeka for 178.</li>
+<li><strong>Confirmed, 10 Dec.</strong> Ocado and M&amp;S reset their joint venture: Ocado dropped its roughly £191m claim and a Merseyside warehouse is due in 2029.</li>
+<li><strong>Confirmed, 9 Dec.</strong> Saudi grocer BinDawood completed a €135.25m purchase of Estonian dairy assets (single source).</li>
+<li><strong>Confirmed, November (background).</strong> Casino: debt to be cut from €1.4bn to €800m, a €390m capital increase targeted for 19 December, Daniel Kretinsky to move above 90% and delist by June 2027. Creditor vote due at the end of January. Whether the capital increase happened was not found.</li>
+<li><strong>Background.</strong> Carrefour: Romania sold to Paval (€823m), its CarrefourSA stake sold, the Argentina sale paused, Poland unsold. Tesco's Czech and Slovak businesses sold to Ahold Delhaize (enterprise value €1.7bn, closing late 2027). Co-op and Southern Co-op cleared by the UK regulator on 6 November.</li>
+<li><strong>Reported.</strong> Asda is scouting acquisition targets (B&amp;M, The Range and Home Bargains named).</li>
+<li><strong>Opinion.</strong> The Grocer expects Sainsbury's to revisit a Morrisons tie-up in 2027.</li>
+</ul></section><section id="b3"><h2><i>3</i>North America</h2><ul>
+<li><strong>Confirmed, 22 Dec.</strong> The Justice Department issued a second request on DoorDash's roughly $17bn Instacart deal ($65 a share, agreed 28 October). Break fee $1.25bn. DoorDash still expects to close in late 2027 or the first half of 2028.</li>
+<li><strong>Confirmed, 3 Dec.</strong> Four Democratic senators urged the department to presume the deal illegal, citing a combined 77% of delivery-platform spending (59% plus 18%). <strong>Opinion:</strong> other analysis puts the combined share of grocery at 19%, so the outcome turns on market definition.</li>
+<li><strong>Reported, 14 Dec.</strong> A campaign group is pressing state officials to block Kroger's $1.65bn purchase of Giant Eagle. No Federal Trade Commission decision found; closing expected in 2027.</li>
+<li><strong>Confirmed, 10 Dec.</strong> Empire's Longo's is buying Vince's Market, four Toronto-area stores; terms undisclosed.</li>
+<li><strong>Confirmed, 16 Dec.</strong> Food Lion completed and reopened Winn-Dixie's five Georgia stores; Winn-Dixie exits Georgia. C&amp;S's majority purchase of Winn-Dixie is pending for early 2027.</li>
+<li><strong>Confirmed, 21 Dec.</strong> Hy-Vee is buying 10 Price Chopper stores.</li>
+<li><strong>Confirmed, 2 Dec.</strong> Distributor Foster-Caviness filed for Chapter 11.</li>
+<li><strong>Opinion, 15 Dec.</strong> PwC expects fewer but more deliberate acquisitions in 2027, steady disposals and the occasional large deal.</li>
+</ul></section><section id="b4"><h2><i>4</i>Asia</h2><ul>
+<li><strong>Reported, 1 Dec.</strong> A consortium led by The Wise Group is the likely buyer of South Korea's Homeplus, at about 1 trillion won, after an earlier sale process failed.</li>
+<li><strong>Reported, 4 Dec.</strong> Walmart is offering to buy back Flipkart staff shares as the Indian unit's listing slips.</li>
+<li><strong>Confirmed, 16 Dec.</strong> Reliance Retail offered 11.88% of its supply-chain infrastructure trust for sale.</li>
+<li><strong>Background.</strong> Zepto's IPO moved to February–May 2027. The DFI and Maxim's asset swap is still conditional. York Holdings (the former Seven &amp; i supermarkets) is weighing acquisitions. The 7-Eleven Inc IPO timing is open.</li>
+</ul></section><section id="b5"><h2><i>5</i>Australia and New Zealand</h2><ul>
+<li><strong>Court, December.</strong> New Zealand's High Court sent the Foodstuffs co-operative merger back to the Commerce Commission to reconsider, without granting clearance.</li>
+<li><strong>Background.</strong> The Australian competition regulator opposed store purchases by Coles (Kalgoorlie) and Woolworths (Karabar). Metcash bought Peries for A$85m.</li>
+</ul></section><section id="b6"><h2><i>6</i>Latin America, Middle East and Africa</h2><ul>
+<li><strong>Confirmed, 22 Dec.</strong> A Pátria property fund bought 15 Atacadão (Carrefour Brasil) store properties for R$744.4m in a sale and leaseback.</li>
+<li><strong>Confirmed, 10 Dec.</strong> Peru's InRetail approved buying Oechsle and Promart for US$355m.</li>
+<li><strong>Confirmed, December.</strong> GPA debt restructuring through debentures of up to R$2.63bn.</li>
+<li><strong>Background.</strong> Cencosud's St Marche and Makro Colombia deals; Shoprite and PicardiRebel; Pick n Pay at 53.1% of Boxer; Spinneys lifted its Saudi stake to 70%; Uber and Getir.</li>
+</ul></section><section id="b7"><h2><i>7</i>What to watch in 2027</h2><ul>
+<li>Justice Department decision on DoorDash and Instacart.</li>
+<li>Federal Trade Commission decision on Kroger and Giant Eagle.</li>
+<li>Homeplus sale and reopening.</li>
+<li>Casino creditor vote (end of January) and delisting.</li>
+<li>Zepto, Flipkart and 7-Eleven Inc listings.</li>
+<li>New Zealand Commerce Commission's second look at Foodstuffs.</li>
+<li>Carrefour's remaining country sales (Argentina, Poland).</li>
+</ul></section><section id="b8"><h2><i>8</i>Not found or not verified</h2><ul>
+<li>In-window news on Seven &amp; i and Couche-Tard, Albertsons, Auchan, Metro AG, Aldi or Lidl acquisitions, Majid Al Futtaim, Lulu, Coupang, CP Group, Walmex, Swiggy, Blinkit, Flink, Picnic or Gopuff.</li>
+<li>Any merger ruling in the window from the Chinese, Indian, Brazilian or Japanese competition authorities.</li>
+<li>Carrefour Romania completion rests on a single source.</li>
+<li>Left out: an EG Group and Boots item (probably a 2022 story), an undated Lulu stake report, and a headline-only item on Aldi Süd in the Philippines.</li>
+</ul></section><div class="part" id="c0"><p class="eyebrow2">Laws and regulation</p><p>Research date: 27 December 2026. Main window: 27 November to 27 December 2026, plus rules already passed that take effect in 2027 (background). 94 sources are filed in the Zegazone collection "Laws and Regulation" under "Global Food Retail Research".</p>
+<p>Status labels: <strong>In force</strong>, <strong>Legislated</strong> (passed, with a start date), <strong>Proposed</strong> (draft, bill or consultation), <strong>Court</strong> (ruling or live case). Every item rests on search-result summaries; article pages could not be opened in this run. This is a research summary, not legal advice.</p><div class="kpis inl"><div class="kpi"><b>12 of 12</b><span>Woolworths tickets misleading</span><em>Federal Court, 4 Dec</em></div><div class="kpi"><b>8% to 1%</b><span>Japan food tax cut</span><em>from April 2027</em></div><div class="kpi"><b>16</b><span>US states raising wages</span><em>1 Jan 2027</em></div><div class="kpi"><b>8 Dec</b><span>Hungary margin cap ended</span><em>after 21 months</em></div></div></div><section id="c1"><h2><i>1</i>Dates to watch</h2><ol class="timeline"><li><time>30 Dec 2026</time><span>Deforestation Regulation applies to large and medium operators <em>(EU; Legislated)</em></span></li><li><time>1 Jan 2027</time><span>Minimum wage rises in 16 states (California $17.40, Washington $17.73, Michigan $15.00) <em>(USA; Legislated)</em></span></li><li><time>1 Jan 2027</time><span>SB 54 packaging sales restriction starts <em>(California; Legislated)</em></span></li><li><time>1 Jan 2027</time><span>New consumption tax (CBS) starts; basic food basket zero-rated <em>(Brazil; Legislated)</em></span></li><li><time>1 Jan 2027</time><span>Excise on sugary drinks rises to 3.2010 pesos a litre <em>(Mexico; Legislated)</em></span></li><li><time>15 Jan 2027</time><span>Red Dye No. 3 must be out of food <em>(USA; Legislated)</em></span></li><li><time>31 Jan 2027</time><span>Supplier negotiation deadline for suppliers under €350m turnover <em>(France; In force)</em></span></li><li><time>1 Feb 2027</time><span>One-year moratorium on new electronic shelf labels <em>(New Jersey; Legislated)</em></span></li><li><time>5 Feb 2027</time><span>Penalty hearing, Woolworths &quot;Prices Dropped&quot; case <em>(Australia; Court)</em></span></li><li><time>11 Feb 2027</time><span>SNAP retailer stocking rule compliance deadline <em>(USA; Legislated)</em></span></li><li><time>Mid-Mar 2027</time><span>New prepackaged food labelling standard <em>(China; Legislated)</em></span></li><li><time>Apr 2027</time><span>Consumption tax on food cut from 8% to 1% (to March 2029) <em>(Japan; Legislated)</em></span></li><li><time>30 Jun 2027</time><span>Markup cap on 17 basic foods expires unless extended <em>(Romania; In force)</em></span></li><li><time>1 Oct 2027</time><span>Deposit return scheme starts <em>(UK; Legislated)</em></span></li><li><time>2 Dec 2027</time><span>AI Act rules for stand-alone high-risk systems <em>(EU; Legislated)</em></span></li></ol></section><section id="c2"><h2><i>2</i>Pricing practices</h2><p>The busiest area in the window.</p>
+<ul>
+<li><strong>Court, Australia, 4 Dec.</strong> The Federal Court found Woolworths made false or misleading "Prices Dropped" claims on all 12 sampled products. The court's benchmark: tickets would not have misled had the product sold at the earlier price for at least 12 weeks before the promotion. Coles lost a similar "Down Down" case in May; penalties in both are pending.</li>
+<li><strong>In force, Australia.</strong> Since 1 July the Food and Grocery Code bans excessive pricing by very large retailers. No enforcement action found.</li>
+<li><strong>Proposed, Poland, 14 Dec.</strong> The consumer authority charged Żabka and Dino over misleading promotions; the maximum fine is 10% of turnover.</li>
+<li><strong>Proposed, New York, 19 Dec.</strong> The governor vetoed a statewide ban on personalised ("surveillance") pricing. New York City's own ban survives, though sources conflict on its start date.</li>
+<li><strong>Legislated, New Jersey.</strong> A ban on surveillance pricing for groceries, with a moratorium on new electronic shelf labels from 1 February 2027. Maryland and Connecticut passed similar laws earlier in 2026.</li>
+<li><strong>Legislated, Illinois, 1 Jan 2027.</strong> Retailers with an app cannot restrict digital promotions in a way that excludes shoppers outside the app or loyalty scheme.</li>
+<li><strong>In force, USA (background).</strong> In October the Federal Trade Commission ordered firms including Walmart, Target, Instacart and DoorDash to disclose personalised-pricing methods.</li>
+<li><strong>Shrinkflation.</strong> Austria's labelling law has applied since 1 April 2026. A German court ruled against a shrunken chocolate bar in May. Australia's unit-pricing reform is still at consultation. No EU-wide law.</li>
+</ul></section><section id="c3"><h2><i>3</i>Price and margin caps</h2><ul>
+<li><strong>In force, Hungary.</strong> The margin cap on food ended on 8 December after 21 months. The European Commission's court case against it continues.</li>
+<li><strong>In force, Romania.</strong> Markup cap on 17 basic food categories extended to 30 June 2027.</li>
+<li><strong>In force, Montenegro.</strong> Margins capped on 53 product groups from 16 December to 30 June 2027.</li>
+<li><strong>In force, Croatia.</strong> Price caps replaced in November by permanent base-price transparency rules.</li>
+<li><strong>In force, Greece.</strong> The margin cap lapsed on 30 June and was not renewed.</li>
+</ul></section><section id="c4"><h2><i>4</i>Supplier relations</h2><ul>
+<li><strong>In force, France.</strong> The 2027 negotiations opened on 1 December under the August 2026 law, which moves the deadline to 31 January for smaller suppliers.</li>
+<li><strong>Proposed, EU.</strong> The revision of the Unfair Trading Practices Directive was expected by the end of 2026; no adopted proposal was found.</li>
+<li><strong>In force, Canada.</strong> The Grocery Code of Conduct has applied since 1 January 2026; the five largest retailers have signed. The 2026 Budget plans action on grocery property controls, with no detail yet.</li>
+<li><strong>In force, Japan.</strong> The amended subcontracting law (now the Fair Transactions Act) took effect on 1 January 2026.</li>
+<li><strong>In force, New Zealand.</strong> The Commerce Commission says more than NZ$6bn a year of supplier rebates harms competition and is prioritising investigations. It is also suing Foodstuffs South Island.</li>
+</ul></section><section id="c5"><h2><i>5</i>Health, labelling and food standards</h2><ul>
+<li><strong>Court, USA, 11 Dec.</strong> A federal judge barred the Agriculture Department from reapproving SNAP soda and candy restrictions in Tennessee, Nebraska, West Virginia and Iowa during an appeal. Planned starts on 1 January and 1 February are off. Waivers in other states stand.</li>
+<li><strong>Proposed, USA, 2 Dec.</strong> Draft federal definition of ultra-processed food; comments to 4 January.</li>
+<li><strong>Legislated, USA.</strong> The FDA revoked certain colour-extraction solvents (reported 22–24 December). Red Dye No. 3 deadline 15 January 2027. A federal front-of-pack label rule is still not final.</li>
+<li><strong>Court, India, 4 Dec.</strong> The Supreme Court ordered mandatory red-hexagon front-of-pack warnings for foods high in fat, sugar or salt.</li>
+<li><strong>In force, Canada.</strong> Front-of-pack nutrition symbol mandatory since 1 January 2026.</li>
+<li><strong>Legislated, China.</strong> New prepackaged food labelling standard from mid-March 2027. A full revision of the Food Safety Law is in draft.</li>
+<li><strong>Legislated, Singapore.</strong> Nutri-Grade labels extend to sauces, seasonings, instant noodles and cooking oil from mid-2027.</li>
+</ul></section><section id="c6"><h2><i>6</i>Taxes</h2><ul>
+<li><strong>Legislated, Japan, 14 Dec.</strong> Consumption tax on food cut from 8% to 1% from April 2027 to March 2029 (upper house vote 126 to 117). Restaurant meals are excluded.</li>
+<li><strong>Legislated, Brazil.</strong> The new consumption tax starts 1 January 2027. The zero rate covers only listed items, so similar products on the same shelf may be taxed differently.</li>
+<li><strong>Legislated, Mexico, 22 Dec.</strong> Excise quotas rise 3.87%; sugary drinks to 3.2010 pesos a litre.</li>
+<li><strong>Proposed.</strong> The Philippines (higher sweetened-drink tax), Indonesia (sugary-drink excise from the second half of 2027) and Thailand (sodium tax). UK tax changes are covered in "Tesco's Research".</li>
+<li><strong>In force.</strong> UAE and Saudi tiered sugar excises since January 2026.</li>
+<li><strong>USA tariffs (background).</strong> More than 200 food products were exempted from "reciprocal" tariffs in November 2025; refunds of struck-down tariffs are now flowing to retailers.</li>
+</ul></section><section id="c7"><h2><i>7</i>Labour and opening hours</h2><ul>
+<li><strong>Legislated, USA.</strong> Sixteen states raise minimum wages on 1 January. New York's general rate stays flat.</li>
+<li><strong>In force, Poland.</strong> The Sunday trading ban is unchanged for 2027; a bill for two trading Sundays a month is still pending.</li>
+<li><strong>Proposed, South Korea.</strong> A bill to let large stores run online dawn delivery during restricted hours is still in committee.</li>
+</ul></section><section id="c8"><h2><i>8</i>Packaging, sustainability and technology</h2><ul>
+<li><strong>Legislated, EU.</strong> Deforestation Regulation applies from 30 December 2026 (30 June 2027 for small operators).</li>
+<li><strong>In force, EU.</strong> Packaging and Packaging Waste Regulation since 12 August 2026; the harmonised label rules are now expected in the second quarter of 2027.</li>
+<li><strong>In force, EU.</strong> Sustainability reporting rules were narrowed in February 2026; due-diligence compliance moves to July 2029.</li>
+<li><strong>Legislated, EU.</strong> Food-waste targets: a 30% per-person cut at retail and households by 2030.</li>
+<li><strong>Legislated, EU.</strong> AI Act high-risk rules delayed to 2 December 2027.</li>
+<li><strong>Legislated, California.</strong> SB 54 packaging restriction from 1 January 2027.</li>
+<li><strong>Court, Canada.</strong> The single-use plastics ban, including grocery bags, stands after a January 2026 appeal ruling.</li>
+</ul></section><section id="c9"><h2><i>9</i>Market access and platforms</h2><ul>
+<li><strong>In force, India.</strong> Foreign investment in multi-brand retail and inventory-based online retail for domestic sale stays restricted.</li>
+<li><strong>In force and proposed, China.</strong> Platform pricing rules since April 2026; draft rules on food-delivery subsidies would bar platforms from forcing merchants to share the cost.</li>
+<li><strong>In force, South Korea.</strong> Coupang fined under the large retail business law for pressing vendors on prices.</li>
+<li><strong>In force, New Zealand.</strong> The government stepped back from breaking up the supermarket duopoly, relying on fast-track consents for new stores. A bill would abolish the Grocery Commissioner role.</li>
+</ul></section><section id="c10"><h2><i>10</i>Not found or not verified</h2><ul>
+<li>A Federal Trade Commission grocery action dated December 2026; a final US front-of-pack rule.</li>
+<li>New self-checkout, bottle-deposit, retail-theft or shrinkflation laws starting in 2027. An X post says San Francisco passed a self-checkout rule; details not read.</li>
+<li>Any delay to the EU Deforestation Regulation after its April 2026 review.</li>
+<li>Indian competition-authority action on quick commerce or dark-store rules.</li>
+<li>Enforcement of Australia's excessive-pricing ban.</li>
+<li>Gulf food price-control rules; anything current for Türkiye, Egypt, Nigeria or Kenya; South African grocery work after January 2025.</li>
+<li>The start date of New York City's pricing ban (sources conflict); the date of the New Zealand Foodstuffs ruling (15 or 18 December).</li>
+</ul></section></main>
+<footer class="wrap"><p>Independent research. Compiled 27 December 2026 from search-result summaries of the sources filed in this collection; article pages were not opened. Not legal or investment advice.</p></footer>
+<div id="tip"></div><script>(function(){document.addEventListener('click',function(e){var g=e.target.closest&&e.target.closest('[data-go]');if(!g)return;e.preventDefault();var el=document.getElementById(g.getAttribute('data-go'));if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});var t=document.getElementById('tip');document.addEventListener('mousemove',function(e){var r=e.target.closest&&e.target.closest('[data-tip]');if(!r){t.style.opacity=0;return}t.textContent=r.getAttribute('data-tip');t.style.opacity=1;var x=Math.min(e.clientX+14,innerWidth-t.offsetWidth-8);t.style.left=x+'px';t.style.top=(e.clientY+16)+'px'})})();</script></body></html>
